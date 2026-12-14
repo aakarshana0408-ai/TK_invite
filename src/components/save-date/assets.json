@@ -1,0 +1,106 @@
+{
+  "save-the-date": {
+    "file": "save-the-date.webp",
+    "width": 645,
+    "height": 143,
+    "sourceBox": [
+      215,
+      652,
+      645,
+      143
+    ]
+  },
+  "and": {
+    "file": "and.webp",
+    "width": 110,
+    "height": 70,
+    "sourceBox": [
+      475,
+      860,
+      110,
+      70
+    ]
+  },
+  "lotus-divider": {
+    "file": "lotus-divider.webp",
+    "width": 400,
+    "height": 60,
+    "sourceBox": [
+      330,
+      1090,
+      400,
+      60
+    ]
+  },
+  "countdown-frame": {
+    "file": "countdown-frame.webp",
+    "width": 828,
+    "height": 254,
+    "sourceBox": [
+      120,
+      1153,
+      828,
+      254
+    ]
+  },
+  "garland-left": {
+    "file": "garland-left.webp",
+    "width": 205,
+    "height": 1034,
+    "sourceBox": [
+      0,
+      0,
+      205,
+      1034
+    ]
+  },
+  "garland-right": {
+    "file": "garland-right.webp",
+    "width": 206,
+    "height": 1034,
+    "sourceBox": [
+      852,
+      0,
+      206,
+      1034
+    ]
+  },
+  "wedding-scene": {
+    "file": "wedding-scene.webp",
+    "width": 1058,
+    "height": 783,
+    "sourceBox": [
+      0,
+      0,
+      1058,
+      783
+    ]
+  },
+  "lotus-left": {
+    "file": "lotus-left.webp",
+    "width": 286,
+    "height": 413,
+    "sourceBox": [
+      0,
+      1074,
+      286,
+      413
+    ]
+  },
+  "lotus-right": {
+    "file": "lotus-right.webp",
+    "width": 286,
+    "height": 413,
+    "sourceBox": [
+      772,
+      1074,
+      286,
+      413
+    ]
+  },
+  "paper": {
+    "file": "paper.webp",
+    "width": 224,
+    "height": 192
+  }
+}

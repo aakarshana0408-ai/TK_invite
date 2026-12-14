@@ -1,0 +1,205 @@
+{
+  "venue-heading": {
+    "file": "venue-heading.webp",
+    "width": 405,
+    "height": 163,
+    "sourceBox": [
+      323,
+      169,
+      405,
+      163
+    ]
+  },
+  "lotus-top": {
+    "file": "lotus-top.webp",
+    "width": 104,
+    "height": 61,
+    "sourceBox": [
+      469,
+      47,
+      104,
+      61
+    ]
+  },
+  "divider-heading": {
+    "file": "divider-heading.webp",
+    "width": 422,
+    "height": 67,
+    "sourceBox": [
+      310,
+      321,
+      422,
+      67
+    ]
+  },
+  "divider-address": {
+    "file": "divider-address.webp",
+    "width": 519,
+    "height": 62,
+    "sourceBox": [
+      260,
+      717,
+      519,
+      62
+    ]
+  },
+  "divider-bottom": {
+    "file": "divider-bottom.webp",
+    "width": 374,
+    "height": 61,
+    "sourceBox": [
+      332,
+      1267,
+      374,
+      61
+    ]
+  },
+  "qr-ornament-left": {
+    "file": "qr-ornament-left.webp",
+    "width": 35,
+    "height": 211,
+    "sourceBox": [
+      272,
+      849,
+      35,
+      211
+    ]
+  },
+  "qr-ornament-right": {
+    "file": "qr-ornament-right.webp",
+    "width": 36,
+    "height": 211,
+    "sourceBox": [
+      733,
+      849,
+      36,
+      211
+    ]
+  },
+  "architecture": {
+    "file": "architecture.webp",
+    "width": 342,
+    "height": 124,
+    "sourceBox": [
+      348,
+      418,
+      342,
+      124
+    ]
+  },
+  "flowers-left": {
+    "file": "flowers-left.webp",
+    "width": 361,
+    "height": 510,
+    "sourceBox": [
+      0,
+      0,
+      361,
+      510
+    ]
+  },
+  "flowers-right": {
+    "file": "flowers-right.webp",
+    "width": 361,
+    "height": 526,
+    "sourceBox": [
+      679,
+      0,
+      361,
+      526
+    ]
+  },
+  "arch": {
+    "file": "arch.webp",
+    "width": 1040,
+    "height": 400,
+    "sourceBox": [
+      0,
+      0,
+      1040,
+      400
+    ]
+  },
+  "border-left": {
+    "file": "border-left.webp",
+    "width": 17,
+    "height": 80,
+    "sourceBox": [
+      0,
+      404,
+      17,
+      80
+    ]
+  },
+  "border-right": {
+    "file": "border-right.webp",
+    "width": 17,
+    "height": 80,
+    "sourceBox": [
+      1023,
+      404,
+      17,
+      80
+    ]
+  },
+  "qr-frame": {
+    "file": "qr-frame.webp",
+    "width": 349,
+    "height": 328,
+    "sourceBox": [
+      346,
+      797,
+      349,
+      328
+    ]
+  },
+  "location-button": {
+    "file": "location-button.webp",
+    "width": 511,
+    "height": 117,
+    "sourceBox": [
+      265,
+      1137,
+      511,
+      117
+    ]
+  },
+  "location-pin": {
+    "file": "location-pin.webp",
+    "width": 48,
+    "height": 65,
+    "sourceBox": [
+      329,
+      1159,
+      48,
+      65
+    ]
+  },
+  "lotus-left": {
+    "file": "lotus-left.webp",
+    "width": 366,
+    "height": 427,
+    "sourceBox": [
+      0,
+      1085,
+      366,
+      427
+    ]
+  },
+  "lotus-right": {
+    "file": "lotus-right.webp",
+    "width": 422,
+    "height": 399,
+    "sourceBox": [
+      618,
+      1113,
+      422,
+      399
+    ]
+  },
+  "paper": {
+    "file": "paper.webp",
+    "width": 256,
+    "height": 192
+  }
+}

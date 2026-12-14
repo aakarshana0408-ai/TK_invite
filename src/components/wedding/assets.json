@@ -1,0 +1,244 @@
+{
+  "our-wedding": {
+    "file": "our-wedding.webp",
+    "width": 608,
+    "height": 210,
+    "sourceBox": [
+      214,
+      404,
+      608,
+      210
+    ]
+  },
+  "canopy-left": {
+    "file": "canopy-left.webp",
+    "width": 295,
+    "height": 329,
+    "sourceBox": [
+      20,
+      5,
+      295,
+      329
+    ]
+  },
+  "canopy-right": {
+    "file": "canopy-right.webp",
+    "width": 295,
+    "height": 329,
+    "sourceBox": [
+      709,
+      5,
+      295,
+      329
+    ]
+  },
+  "temple": {
+    "file": "temple.webp",
+    "width": 552,
+    "height": 268,
+    "sourceBox": [
+      234,
+      18,
+      552,
+      268
+    ]
+  },
+  "ganesha": {
+    "file": "ganesha.webp",
+    "width": 250,
+    "height": 117,
+    "sourceBox": [
+      386,
+      140,
+      250,
+      117
+    ]
+  },
+  "shiva": {
+    "file": "shiva.webp",
+    "width": 215,
+    "height": 560,
+    "sourceBox": [
+      10,
+      360,
+      215,
+      560
+    ]
+  },
+  "parvati": {
+    "file": "parvati.webp",
+    "width": 229,
+    "height": 540,
+    "sourceBox": [
+      785,
+      395,
+      229,
+      540
+    ]
+  },
+  "garden-left": {
+    "file": "garden-left.webp",
+    "width": 355,
+    "height": 456,
+    "sourceBox": [
+      10,
+      1058,
+      355,
+      456
+    ]
+  },
+  "garden-right": {
+    "file": "garden-right.webp",
+    "width": 366,
+    "height": 456,
+    "sourceBox": [
+      648,
+      1058,
+      366,
+      456
+    ]
+  },
+  "divider-lotus": {
+    "file": "divider-lotus.webp",
+    "width": 320,
+    "height": 61,
+    "sourceBox": [
+      352,
+      876,
+      320,
+      61
+    ]
+  },
+  "divider-small": {
+    "file": "divider-small.webp",
+    "width": 276,
+    "height": 33,
+    "sourceBox": [
+      375,
+      1185,
+      276,
+      33
+    ]
+  },
+  "date-flower": {
+    "file": "date-flower.webp",
+    "width": 33,
+    "height": 35,
+    "sourceBox": [
+      237,
+      977,
+      33,
+      35
+    ]
+  },
+  "botanical-left": {
+    "file": "botanical-left.webp",
+    "width": 80,
+    "height": 37,
+    "sourceBox": [
+      333,
+      1074,
+      80,
+      37
+    ]
+  },
+  "botanical-right": {
+    "file": "botanical-right.webp",
+    "width": 80,
+    "height": 37,
+    "sourceBox": [
+      615,
+      1074,
+      80,
+      37
+    ]
+  },
+  "ampersand-left": {
+    "file": "ampersand-left.webp",
+    "width": 137,
+    "height": 15,
+    "sourceBox": [
+      337,
+      753,
+      137,
+      15
+    ]
+  },
+  "ampersand-right": {
+    "file": "ampersand-right.webp",
+    "width": 138,
+    "height": 15,
+    "sourceBox": [
+      550,
+      753,
+      138,
+      15
+    ]
+  },
+  "corner-top-left": {
+    "file": "corner-top-left.webp",
+    "width": 63,
+    "height": 59,
+    "sourceBox": [
+      10,
+      10,
+      63,
+      59
+    ]
+  },
+  "corner-top-right": {
+    "file": "corner-top-right.webp",
+    "width": 63,
+    "height": 59,
+    "sourceBox": [
+      951,
+      10,
+      63,
+      59
+    ]
+  },
+  "corner-bottom-left": {
+    "file": "corner-bottom-left.webp",
+    "width": 53,
+    "height": 47,
+    "sourceBox": [
+      10,
+      1477,
+      53,
+      47
+    ]
+  },
+  "corner-bottom-right": {
+    "file": "corner-bottom-right.webp",
+    "width": 53,
+    "height": 47,
+    "sourceBox": [
+      961,
+      1477,
+      53,
+      47
+    ]
+  },
+  "location-pin": {
+    "file": "location-pin.webp",
+    "width": 36,
+    "height": 46,
+    "sourceBox": [
+      332,
+      1245,
+      36,
+      46
+    ]
+  },
+  "paper": {
+    "file": "paper.webp",
+    "width": 100,
+    "height": 40,
+    "sourceBox": [
+      420,
+      355,
+      100,
+      40
+    ]
+  }
+}

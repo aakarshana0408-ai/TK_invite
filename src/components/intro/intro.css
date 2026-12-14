@@ -1,0 +1,15 @@
+@layer components {
+.cinematic-shell{width:100%;height:100%}
+.cinematic-shell:not([data-intro-phase=done]) .invitation-experience{overflow-y:hidden;scroll-behavior:auto}
+.cinematic-intro{position:fixed;inset:0;z-index:100;width:100%;height:100vh;height:100dvh;display:grid;place-items:center;isolation:isolate;overflow:hidden;background:transparent;opacity:1;transition:opacity 900ms cubic-bezier(.45,0,.2,1);outline:none}
+.cinematic-intro[data-fading=true]{opacity:0;pointer-events:none;will-change:opacity}
+.cinematic-intro[data-dissolving=true]{will-change:opacity}
+.cinematic-video-stage{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#510b10,#370609 70%,#240304);opacity:1;will-change:opacity}
+.cinematic-intro[data-dissolving=true] .intro-skip{opacity:0;pointer-events:none;transition:opacity 350ms ease}
+.cinematic-intro-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.intro-skip{position:absolute;z-index:2;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));color:#fff2df;background:#79050099;border:0;border-radius:3px;min-height:44px;padding:8px 12px;font:400 .8rem 'EB Garamond',Georgia,serif;letter-spacing:.06em;text-decoration:underline;text-decoration-color:#c6a15b;text-underline-offset:6px;touch-action:manipulation}
+.intro-skip:focus-visible{outline:1px solid #f3d698;outline-offset:4px}
+}
+@layer motion {
+.cinematic-shell:is([data-intro-phase=welcome],[data-intro-phase=playing]) .opening *{animation-play-state:paused!important}
+}

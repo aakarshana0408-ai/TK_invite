@@ -1,0 +1,562 @@
+[
+  {
+    "engine": "chromium",
+    "width": 360,
+    "height": 640,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640,
+        "bottom": 640
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 540,
+        "bottom": 540
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 540,
+        "width": 360,
+        "height": 100,
+        "bottom": 640
+      },
+      ".closing-initials": {
+        "x": 10.796875,
+        "y": 578.609375,
+        "width": 77.828125,
+        "height": 24.65625,
+        "bottom": 603.265625
+      },
+      ".closing-footer-centre": {
+        "x": 95.390625,
+        "y": 553,
+        "width": 179.34375,
+        "height": 75.890625,
+        "bottom": 628.890625
+      },
+      ".closing-share": {
+        "x": 95.390625,
+        "y": 584.890625,
+        "width": 179.34375,
+        "height": 44,
+        "bottom": 628.890625
+      },
+      ".closing-reference-names": {
+        "x": 16.203125,
+        "y": 175.828125,
+        "width": 327.59375,
+        "height": 26.640625,
+        "bottom": 202.46875
+      },
+      ".closing-thanks-line": {
+        "x": 93.59375,
+        "y": 468.875,
+        "width": 172.796875,
+        "height": 27.65625,
+        "bottom": 496.53125
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 540,
+        "bottom": 540
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 375,
+    "height": 667,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 667,
+        "bottom": 667
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 567,
+        "bottom": 567
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 567,
+        "width": 375,
+        "height": 100,
+        "bottom": 667
+      },
+      ".closing-initials": {
+        "x": 11.25,
+        "y": 605.9375,
+        "width": 81.0625,
+        "height": 24.65625,
+        "bottom": 630.59375
+      },
+      ".closing-footer-centre": {
+        "x": 99.359375,
+        "y": 580,
+        "width": 186.8125,
+        "height": 76.53125,
+        "bottom": 656.53125
+      },
+      ".closing-share": {
+        "x": 99.359375,
+        "y": 612.53125,
+        "width": 186.8125,
+        "height": 44,
+        "bottom": 656.53125
+      },
+      ".closing-reference-names": {
+        "x": 16.875,
+        "y": 184.59375,
+        "width": 341.25,
+        "height": 27.296875,
+        "bottom": 211.890625
+      },
+      ".closing-thanks-line": {
+        "x": 97.5,
+        "y": 492.984375,
+        "width": 180,
+        "height": 28.8125,
+        "bottom": 521.796875
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 567,
+        "bottom": 567
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "height": 664,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 664,
+        "bottom": 664
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 564,
+        "bottom": 564
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 564,
+        "width": 390,
+        "height": 100,
+        "bottom": 664
+      },
+      ".closing-initials": {
+        "x": 11.6875,
+        "y": 603.25,
+        "width": 84.3125,
+        "height": 24.65625,
+        "bottom": 627.90625
+      },
+      ".closing-footer-centre": {
+        "x": 103.328125,
+        "y": 577,
+        "width": 194.296875,
+        "height": 77.15625,
+        "bottom": 654.15625
+      },
+      ".closing-share": {
+        "x": 103.328125,
+        "y": 610.15625,
+        "width": 194.296875,
+        "height": 44,
+        "bottom": 654.15625
+      },
+      ".closing-reference-names": {
+        "x": 17.546875,
+        "y": 184.9375,
+        "width": 354.890625,
+        "height": 28.375,
+        "bottom": 213.3125
+      },
+      ".closing-thanks-line": {
+        "x": 101.40625,
+        "y": 489.84375,
+        "width": 187.1875,
+        "height": 29.953125,
+        "bottom": 519.796875
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 564,
+        "bottom": 564
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "height": 844,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "bottom": 844
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 734.28125,
+        "bottom": 734.28125
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 734.28125,
+        "width": 390,
+        "height": 109.71875,
+        "bottom": 844
+      },
+      ".closing-initials": {
+        "x": 11.6875,
+        "y": 776.5625,
+        "width": 84.3125,
+        "height": 24.65625,
+        "bottom": 801.21875
+      },
+      ".closing-footer-centre": {
+        "x": 103.328125,
+        "y": 750.3125,
+        "width": 194.296875,
+        "height": 77.15625,
+        "bottom": 827.46875
+      },
+      ".closing-share": {
+        "x": 103.328125,
+        "y": 783.46875,
+        "width": 194.296875,
+        "height": 44,
+        "bottom": 827.46875
+      },
+      ".closing-reference-names": {
+        "x": 17.546875,
+        "y": 237.65625,
+        "width": 354.890625,
+        "height": 28.8125,
+        "bottom": 266.46875
+      },
+      ".closing-thanks-line": {
+        "x": 101.40625,
+        "y": 607.734375,
+        "width": 187.1875,
+        "height": 29.953125,
+        "bottom": 637.6875
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 734.28125,
+        "bottom": 734.28125
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 393,
+    "height": 852,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 852,
+        "bottom": 852
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 741.25,
+        "bottom": 741.25
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 741.25,
+        "width": 393,
+        "height": 110.75,
+        "bottom": 852
+      },
+      ".closing-initials": {
+        "x": 11.78125,
+        "y": 783.75,
+        "width": 84.96875,
+        "height": 24.65625,
+        "bottom": 808.40625
+      },
+      ".closing-footer-centre": {
+        "x": 104.125,
+        "y": 757.4375,
+        "width": 195.796875,
+        "height": 77.28125,
+        "bottom": 834.71875
+      },
+      ".closing-share": {
+        "x": 104.125,
+        "y": 790.71875,
+        "width": 195.796875,
+        "height": 44,
+        "bottom": 834.71875
+      },
+      ".closing-reference-names": {
+        "x": 17.6875,
+        "y": 239.78125,
+        "width": 357.625,
+        "height": 29.046875,
+        "bottom": 268.828125
+      },
+      ".closing-thanks-line": {
+        "x": 102.1875,
+        "y": 613.484375,
+        "width": 188.625,
+        "height": 30.1875,
+        "bottom": 643.671875
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 741.25,
+        "bottom": 741.25
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 412,
+    "height": 915,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 915,
+        "bottom": 915
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 796.0625,
+        "bottom": 796.0625
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 796.0625,
+        "width": 412,
+        "height": 118.9375,
+        "bottom": 915
+      },
+      ".closing-initials": {
+        "x": 12.359375,
+        "y": 840.109375,
+        "width": 89.0625,
+        "height": 24.71875,
+        "bottom": 864.828125
+      },
+      ".closing-footer-centre": {
+        "x": 109.15625,
+        "y": 813.4375,
+        "width": 205.25,
+        "height": 78.078125,
+        "bottom": 891.515625
+      },
+      ".closing-share": {
+        "x": 109.15625,
+        "y": 847.515625,
+        "width": 205.25,
+        "height": 44,
+        "bottom": 891.515625
+      },
+      ".closing-reference-names": {
+        "x": 18.546875,
+        "y": 256.984375,
+        "width": 374.90625,
+        "height": 30.4375,
+        "bottom": 287.421875
+      },
+      ".closing-thanks-line": {
+        "x": 107.125,
+        "y": 658.671875,
+        "width": 197.75,
+        "height": 31.65625,
+        "bottom": 690.328125
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 796.0625,
+        "bottom": 796.0625
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 430,
+    "height": 932,
+    "boxes": {
+      ".closing-stage": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 932,
+        "bottom": 932
+      },
+      ".closing-reference-content": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 810.84375,
+        "bottom": 810.84375
+      },
+      ".closing-reference-footer": {
+        "x": 0,
+        "y": 810.84375,
+        "width": 430,
+        "height": 121.15625,
+        "bottom": 932
+      },
+      ".closing-initials": {
+        "x": 12.890625,
+        "y": 855.34375,
+        "width": 92.96875,
+        "height": 25.796875,
+        "bottom": 881.140625
+      },
+      ".closing-footer-centre": {
+        "x": 113.9375,
+        "y": 828.546875,
+        "width": 214.234375,
+        "height": 79.40625,
+        "bottom": 907.953125
+      },
+      ".closing-share": {
+        "x": 113.9375,
+        "y": 863.953125,
+        "width": 214.234375,
+        "height": 44,
+        "bottom": 907.953125
+      },
+      ".closing-reference-names": {
+        "x": 19.34375,
+        "y": 261.875,
+        "width": 391.296875,
+        "height": 31.765625,
+        "bottom": 293.640625
+      },
+      ".closing-thanks-line": {
+        "x": 111.796875,
+        "y": 671.03125,
+        "width": 206.390625,
+        "height": 33.015625,
+        "bottom": 704.046875
+      },
+      ".closing-decorations": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 810.84375,
+        "bottom": 810.84375
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "height": 960,
+    "boxes": {
+      ".closing-stage": {
+        "x": 449.765625,
+        "y": 0,
+        "width": 540.46875,
+        "height": 960,
+        "bottom": 960
+      },
+      ".closing-reference-content": {
+        "x": 449.765625,
+        "y": 0,
+        "width": 540.46875,
+        "height": 835.203125,
+        "bottom": 835.203125
+      },
+      ".closing-reference-footer": {
+        "x": 449.765625,
+        "y": 835.203125,
+        "width": 540.46875,
+        "height": 124.796875,
+        "bottom": 960
+      },
+      ".closing-initials": {
+        "x": 465.96875,
+        "y": 880.078125,
+        "width": 116.84375,
+        "height": 37.4375,
+        "bottom": 917.515625
+      },
+      ".closing-footer-centre": {
+        "x": 592.96875,
+        "y": 853.4375,
+        "width": 269.265625,
+        "height": 90.734375,
+        "bottom": 944.171875
+      },
+      ".closing-share": {
+        "x": 592.96875,
+        "y": 900.171875,
+        "width": 269.265625,
+        "height": 44,
+        "bottom": 944.171875
+      },
+      ".closing-reference-names": {
+        "x": 474.09375,
+        "y": 275.71875,
+        "width": 491.8125,
+        "height": 38.703125,
+        "bottom": 314.421875
+      },
+      ".closing-thanks-line": {
+        "x": 590.28125,
+        "y": 689.140625,
+        "width": 259.421875,
+        "height": 41.515625,
+        "bottom": 730.65625
+      },
+      ".closing-decorations": {
+        "x": 449.765625,
+        "y": 0,
+        "width": 540.46875,
+        "height": 835.203125,
+        "bottom": 835.203125
+      }
+    }
+  }
+]

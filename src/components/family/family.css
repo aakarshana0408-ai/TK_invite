@@ -1,0 +1,61 @@
+@layer components {
+.family-page{color:var(--green)}
+.family-layout{min-height:100%;width:min(100%,1000px);margin-inline:auto;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:clamp(5px,.8dvh,9px);padding:max(clamp(76px,12dvh,118px),env(safe-area-inset-top)) clamp(43px,10vw,90px) clamp(105px,17.2dvh,165px);text-align:center}
+.family-header{width:100%}
+.family-kicker{font-size:clamp(.67rem,1.6dvh,.88rem);letter-spacing:.14em;line-height:1.3}
+.family-heading{font-family:var(--heading);font-size:clamp(1.9rem,5dvh,3.5rem);line-height:.9;color:var(--green);letter-spacing:-.025em;margin-top:clamp(7px,1.1dvh,12px)}
+.family-heading-first{display:inline-block}
+.family-heading-second{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.15em}
+.family-calligraphy{font-family:'Great Vibes',cursive;font-size:1.38em;line-height:1;color:#a57c1b;padding:.04em .08em 0 0}
+.family-layout>.gold-divider{width:52%;max-width:285px}
+.family-introduction,.family-blessing{font-size:clamp(.92rem,2.15dvh,1.17rem);font-style:italic;line-height:1.2;max-width:620px;text-wrap:pretty}
+.family-list{display:grid;grid-template-columns:1fr;justify-items:center;gap:clamp(6px,1dvh,12px);width:100%}
+.family-detail{display:flex;flex-direction:column;align-items:center;gap:clamp(3px,.5dvh,6px);width:100%;min-width:0}
+.family-label{font-size:clamp(.7rem,1.65dvh,.95rem);letter-spacing:.12em;line-height:1.25;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;white-space:nowrap}
+.family-label:before,.family-label:after{content:'';height:1px;width:clamp(18px,5vw,45px);background:var(--gold)}
+.family-parents{max-width:100%}
+.family-parents p{font-size:clamp(1.28rem,3.4dvh,1.95rem);line-height:1.06;letter-spacing:-.018em;overflow-wrap:anywhere}
+.family-location{display:flex;align-items:center;justify-content:center;gap:7px;font-style:italic;font-size:clamp(.93rem,2.1dvh,1.2rem);line-height:1.1}
+.between-families{width:60%;height:clamp(10px,1.6dvh,16px)}
+.family-blessing{max-width:70%;text-wrap:balance}
+.family-side-border{position:absolute;top:26%;bottom:18%;width:1px;background:linear-gradient(transparent,#b18b3266 10%,#b18b3266 90%,transparent);z-index:1}
+.family-side-border.left{left:20px}.family-side-border.right{right:20px}
+.family-side-border>.original-art{position:absolute;top:32%;left:50%;translate:-50% 0;width:27px}
+.family-garden{position:absolute;bottom:0;left:50%;translate:-50% 0;width:min(100%,900px);pointer-events:none;z-index:1}
+.family-garden>.cohesive-scene{width:100%}
+.family-garden>:is(.garden-left,.garden-right,.garden-floor){display:none}
+.lamp-glow{position:absolute;left:6%;top:15%;width:7%;height:5%;background:radial-gradient(ellipse,#ffca5966,transparent 70%);filter:blur(3px);pointer-events:none}
+@media(max-width:759px){
+ .family-layout{padding-top:max(calc(clamp(76px,12dvh,118px) + 16px),env(safe-area-inset-top))}
+}
+@media(min-width:760px){
+ .family-layout{padding-top:clamp(175px,23dvh,230px);padding-bottom:clamp(150px,23dvh,220px);gap:15px}
+ .family-heading br{display:none}.family-heading-second{margin-left:.15em}
+ .family-heading{font-size:clamp(2.9rem,6dvh,3.7rem)}
+ .family-list{grid-template-columns:1fr 1fr;gap:40px}.between-families{display:none}
+ .family-parents p{font-size:clamp(1.6rem,3.5dvh,2.15rem)}
+ .family-blessing{max-width:650px}
+ .family-garden{width:100%;height:0}
+ .family-garden>.garden-mobile{display:none}
+ .family-garden>:is(.garden-left,.garden-right,.garden-floor){display:block;position:absolute;bottom:0}
+ .family-garden>.garden-left{left:0;width:clamp(130px,15vw,190px)}
+ .family-garden>.garden-right{right:0;width:clamp(85px,11vw,140px)}
+ .family-garden>.garden-floor{left:50%;translate:-50% 0;width:min(52%,650px)}
+ .family-garden>.lamp-glow{display:none}
+ .family-side-border.left{left:max(25px,calc(50% - 455px))}.family-side-border.right{right:max(25px,calc(50% - 455px))}
+}
+
+}
+
+@layer motion {
+/* Only text replays. Original decorative entrances keep their existing state. */
+.family-page[data-family-observed=true] .family-reveal{animation:none}
+.family-page[data-family-observed=true][data-family-entered=false] .family-reveal{opacity:0;translate:0 6px}
+.family-page[data-family-observed=true][data-family-entered=true] .family-reveal{animation:family-text-entry .4s cubic-bezier(.2,.65,.3,1) var(--delay,0s) backwards}
+.family-page[data-family-observed=true][data-family-entered=true] .family-divider-reveal{animation-name:family-divider-entry;animation-duration:.45s}
+.family-page[data-family-observed=true][data-family-entered=true] .family-calligraphy{animation:family-calligraphic-entry .6s ease .27s backwards}
+@keyframes family-text-entry{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes family-divider-entry{from{opacity:0;clip-path:inset(0 50%)}to{opacity:1;clip-path:inset(0)}}
+@keyframes family-calligraphic-entry{from{opacity:0;clip-path:inset(-.35em 100% -.35em -.2em)}to{opacity:1;clip-path:inset(-.35em -.35em -.35em -.2em)}}
+@media(prefers-reduced-motion:reduce){.family-page[data-family-observed=true] .family-reveal{opacity:1;translate:none;animation:none!important}.family-page .family-calligraphy{animation:none!important}}
+}

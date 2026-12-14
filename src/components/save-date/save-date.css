@@ -1,0 +1,61 @@
+@font-face{font-family:'Save Date Serif';font-style:normal;font-weight:600;font-display:swap;src:url('@fontsource/eb-garamond/files/eb-garamond-latin-600-normal.woff2') format('woff2')}
+@layer components {
+.save-date-reference{--save-ink:#3b160f;--save-maroon:#800c0e;--save-gold:#c5870b;background:#fff4e4 url('/assets/save-date/paper.webp') repeat;background-size:224px 192px;color:var(--save-ink)}
+.save-stage{--save-width:min(100vw,71dvh);position:relative;width:var(--save-width);height:100%;min-height:min-content;margin-inline:auto;display:flex;flex-direction:column;align-items:center;text-align:center;isolation:isolate}
+.save-art{display:block;line-height:0;pointer-events:none}
+.save-art>img{display:block;width:100%;height:auto;pointer-events:none}
+.save-top-scene{position:relative;width:100%;aspect-ratio:1058/660;flex:none;z-index:1}
+.save-wedding-scene{position:absolute;inset:0 0 auto;width:100%}
+.save-garlands{position:absolute;inset:0;pointer-events:none;z-index:3}
+.save-garland{position:absolute;top:0;width:19.38%}
+.save-garland-left{left:0}
+.save-garland-right{right:0;width:19.47%}
+.save-wording{width:100%;flex:1;min-height:min-content;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;gap:clamp(5px,.9dvh,10px);padding-block:clamp(0px,.3dvh,4px);position:relative;z-index:2}
+.save-date-reference .save-heading{width:61%;max-width:none;font-size:inherit;line-height:1;overflow:visible}
+.save-handwriting{width:100%;overflow:visible}
+.save-date-reference .save-name{font-family:'Save Date Serif',Georgia,serif;font-weight:600;font-size:clamp(1.25rem,min(5.6vw,3.9dvh),2.2rem);letter-spacing:.14em;line-height:1.16;white-space:nowrap;max-width:64%;padding-left:.14em;color:var(--save-ink)}
+.save-and-row{width:55%;display:flex;align-items:center;gap:4.5%;flex:none}
+.save-and-line{display:block;flex:1;height:1px;background:var(--save-ink)}
+.save-and{display:block;width:18.8%;flex:none}
+.save-and>.save-art{width:100%}
+.save-date-row{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3.4vw,24px);font-family:'Save Date Serif',Georgia,serif;font-weight:600;font-size:clamp(.88rem,min(3.7vw,2.8dvh),1.6rem);letter-spacing:.13em;line-height:1;white-space:nowrap}
+.save-date-row>strong{font-family:'EB Garamond',Georgia,serif;font-size:1.8em;line-height:1;font-weight:500;border-inline:1px solid var(--save-ink);padding-inline:clamp(12px,3.4vw,24px);letter-spacing:.02em}
+.save-lotus-divider{width:36%;flex:none}
+.save-footer{position:relative;flex:none;width:100%;aspect-ratio:1058/413;margin-top:calc(var(--save-width) * -.075)}
+.save-countdown-frame{position:absolute;left:11.34%;top:19.13%;width:78.26%;aspect-ratio:828/254;z-index:2}
+.save-countdown-content{position:absolute;inset:24% 10.5% 29%;display:flex;align-items:center;justify-content:center}
+.save-countdown-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;align-items:center;color:var(--save-maroon)}
+.save-countdown-column{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;position:relative}
+.save-countdown-column+.save-countdown-column:before{content:'';position:absolute;left:0;top:10%;height:80%;width:1px;background:var(--save-gold)}
+.save-date-reference .countdown-number{display:block;font-family:'EB Garamond',Georgia,serif;font-size:clamp(1.55rem,min(7.7vw,4.8dvh),3rem);font-weight:400;font-variant-numeric:lining-nums tabular-nums;line-height:.95;letter-spacing:0}
+.save-date-reference .countdown-unit{display:block;color:var(--save-maroon);font-family:'EB Garamond',Georgia,serif;font-size:clamp(.67rem,min(3.05vw,1.9dvh),1.3rem);font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;line-height:1.1;margin-top:1px}
+.save-date-reference .celebration-message{font-family:'EB Garamond',Georgia,serif;font-size:clamp(.85rem,min(4.1vw,3dvh),1.7rem);font-style:italic;font-weight:400;color:var(--save-maroon);line-height:1.05;padding:0;margin:0;max-width:none;background:none}
+.save-bottom-lotus{position:absolute;bottom:0;width:27.03%;z-index:1}
+.save-lotus-left{left:0}
+.save-lotus-right{right:0}
+@media(max-width:759px){.save-stage{--save-width:100vw}}
+@media(max-width:759px) and (max-height:700px){
+ .save-wording{gap:3px;padding-block:0}
+ .save-date-reference .save-name{font-size:clamp(1.2rem,5.6vw,1.35rem)}
+ .save-date-row{font-size:.9rem}
+}
+@media(min-width:760px){
+ .save-stage{--save-width:min(100vw,65dvh)}
+ .save-wording{gap:3px;padding-block:0}
+ .save-date-reference .save-name{font-size:clamp(1.5rem,3.4dvh,2.2rem)}
+ .save-date-row{gap:20px}
+ .save-date-row>strong{padding-inline:20px}
+}
+}
+@layer motion {
+.save-date-reference[data-entered=true] .save-reveal{animation:save-soft-entry .5s ease var(--save-delay,0s) backwards}
+.save-date-reference[data-entered=true] .save-handwriting{animation:save-handwriting .85s cubic-bezier(.2,.6,.3,1) .2s backwards}
+.save-date-reference[data-entered=true] .save-lotus-divider{animation:save-divider .55s ease 1.08s backwards}
+.save-date-reference[data-entered=true] .save-garland>img{transform-origin:50% 0;animation:save-garland-sway 10s ease-in-out 1.9s infinite}
+.save-date-reference[data-entered=true] .save-garland-right>img{animation-direction:reverse;animation-duration:11s}
+@keyframes save-soft-entry{from{opacity:0}to{opacity:1}}
+@keyframes save-handwriting{from{opacity:.05;clip-path:inset(-5% 100% -5% -5%)}to{opacity:1;clip-path:inset(-5%)}}
+@keyframes save-divider{from{opacity:0;clip-path:inset(-5% 50%)}to{opacity:1;clip-path:inset(-5%)}}
+@keyframes save-garland-sway{0%,100%{rotate:0deg}50%{rotate:.08deg}}
+@media(prefers-reduced-motion:reduce){.save-date-reference *{animation:none!important}}
+}

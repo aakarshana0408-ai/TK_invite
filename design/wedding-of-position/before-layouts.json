@@ -1,0 +1,234 @@
+[
+  {
+    "width": 360,
+    "height": 640,
+    "boxes": {
+      ".wedding-title": {
+        "x": 73.234375,
+        "y": 159.828125,
+        "width": 213.515625,
+        "height": 73.734375,
+        "bottom": 233.5625
+      },
+      ".wedding-of": {
+        "x": 173.3125,
+        "y": 237.375,
+        "width": 13.359375,
+        "height": 21.890625,
+        "bottom": 259.265625
+      },
+      ".wedding-groom": {
+        "x": 124.59375,
+        "y": 263.078125,
+        "width": 110.796875,
+        "height": 29.359375,
+        "bottom": 292.4375
+      },
+      ".wedding-bride": {
+        "x": 128.65625,
+        "y": 316.734375,
+        "width": 102.6875,
+        "height": 29.359375,
+        "bottom": 346.09375
+      },
+      ".wedding-portraits": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640,
+        "bottom": 640
+      },
+      ".wedding-date-row": {
+        "x": 23,
+        "y": 382.53125,
+        "width": 314,
+        "height": 37.296875,
+        "bottom": 419.828125
+      }
+    },
+    "ofInk": {
+      "top": 240.823,
+      "bottom": 260.823,
+      "centre": 181.93627166748047
+    },
+    "groomInk": {
+      "top": 259.266125,
+      "bottom": 287.266125,
+      "centre": 181.12499237060547
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "boxes": {
+      ".wedding-title": {
+        "x": 74.59375,
+        "y": 203.859375,
+        "width": 240.796875,
+        "height": 83.15625,
+        "bottom": 287.015625
+      },
+      ".wedding-of": {
+        "x": 186.421875,
+        "y": 292.078125,
+        "width": 17.15625,
+        "height": 28.125,
+        "bottom": 320.203125
+      },
+      ".wedding-groom": {
+        "x": 117.078125,
+        "y": 325.265625,
+        "width": 155.84375,
+        "height": 41.3125,
+        "bottom": 366.578125
+      },
+      ".wedding-bride": {
+        "x": 122.78125,
+        "y": 398.640625,
+        "width": 144.421875,
+        "height": 41.3125,
+        "bottom": 439.953125
+      },
+      ".wedding-portraits": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "bottom": 844
+      },
+      ".wedding-date-row": {
+        "x": 23,
+        "y": 492.265625,
+        "width": 344,
+        "height": 45.421875,
+        "bottom": 537.6875
+      }
+    },
+    "ofInk": {
+      "top": 297.151825,
+      "bottom": 322.151825,
+      "centre": 197.57257080078125
+    },
+    "groomInk": {
+      "top": 317.926725,
+      "bottom": 359.926725,
+      "centre": 196.65381622314453
+    }
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "boxes": {
+      ".wedding-title": {
+        "x": 80.59375,
+        "y": 224.75,
+        "width": 268.796875,
+        "height": 92.828125,
+        "bottom": 317.578125
+      },
+      ".wedding-of": {
+        "x": 205.515625,
+        "y": 323.15625,
+        "width": 18.953125,
+        "height": 31.078125,
+        "bottom": 354.234375
+      },
+      ".wedding-groom": {
+        "x": 128.953125,
+        "y": 359.8125,
+        "width": 172.078125,
+        "height": 45.625,
+        "bottom": 405.4375
+      },
+      ".wedding-bride": {
+        "x": 135.265625,
+        "y": 440.828125,
+        "width": 159.46875,
+        "height": 45.625,
+        "bottom": 486.453125
+      },
+      ".wedding-portraits": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 932,
+        "bottom": 932
+      },
+      ".wedding-date-row": {
+        "x": 23,
+        "y": 544.203125,
+        "width": 384,
+        "height": 49.9375,
+        "bottom": 594.140625
+      }
+    },
+    "ofInk": {
+      "top": 329.19735000000003,
+      "bottom": 356.19735000000003,
+      "centre": 217.65547943115234
+    },
+    "groomInk": {
+      "top": 353.62785,
+      "bottom": 397.62785,
+      "centre": 216.43282318115234
+    }
+  },
+  {
+    "width": 1440,
+    "height": 960,
+    "boxes": {
+      ".wedding-title": {
+        "x": 500,
+        "y": 224.546875,
+        "width": 440,
+        "height": 151.96875,
+        "bottom": 376.515625
+      },
+      ".wedding-of": {
+        "x": 710.234375,
+        "y": 382.25,
+        "width": 19.53125,
+        "height": 32.015625,
+        "bottom": 414.265625
+      },
+      ".wedding-groom": {
+        "x": 620.28125,
+        "y": 420,
+        "width": 199.4375,
+        "height": 52.875,
+        "bottom": 472.875
+      },
+      ".wedding-bride": {
+        "x": 627.59375,
+        "y": 509.328125,
+        "width": 184.8125,
+        "height": 52.875,
+        "bottom": 562.203125
+      },
+      ".wedding-portraits": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 960,
+        "bottom": 960
+      },
+      ".wedding-date-row": {
+        "x": 395,
+        "y": 614.953125,
+        "width": 650,
+        "height": 51.390625,
+        "bottom": 666.34375
+      }
+    },
+    "ofInk": {
+      "top": 388.258,
+      "bottom": 416.258,
+      "centre": 723.0316848754883
+    },
+    "groomInk": {
+      "top": 412.9384,
+      "bottom": 462.9384,
+      "centre": 721.7390441894531
+    }
+  }
+]

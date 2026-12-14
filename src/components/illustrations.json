@@ -1,0 +1,380 @@
+{
+  "opening/bell-left-high": {
+    "file": "opening-bell-left-high.webp",
+    "width": 77,
+    "height": 80,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      153,
+      127,
+      77,
+      80
+    ],
+    "kind": "bell",
+    "bytes": 5790
+  },
+  "opening/bell-right-high": {
+    "file": "opening-bell-right-high.webp",
+    "width": 78,
+    "height": 80,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      707,
+      127,
+      78,
+      80
+    ],
+    "kind": "bell",
+    "bytes": 5816
+  },
+  "opening/bell-left-low": {
+    "file": "opening-bell-left-low.webp",
+    "width": 81,
+    "height": 89,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      73,
+      219,
+      81,
+      89
+    ],
+    "kind": "bell",
+    "bytes": 6544
+  },
+  "opening/bell-right-low": {
+    "file": "opening-bell-right-low.webp",
+    "width": 85,
+    "height": 89,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      778,
+      219,
+      85,
+      89
+    ],
+    "kind": "bell",
+    "bytes": 6668
+  },
+  "opening/frame": {
+    "file": "opening-frame.webp",
+    "width": 935,
+    "height": 700,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      0,
+      0,
+      935,
+      700
+    ],
+    "kind": "frame-composite",
+    "bytes": 506814
+  },
+  "family/bell-left": {
+    "file": "family-bell-left.webp",
+    "width": 73,
+    "height": 98,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      61,
+      226,
+      73,
+      98
+    ],
+    "kind": "bell",
+    "bytes": 6446
+  },
+  "family/bell-right": {
+    "file": "family-bell-right.webp",
+    "width": 76,
+    "height": 98,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      764,
+      226,
+      76,
+      98
+    ],
+    "kind": "bell",
+    "bytes": 6754
+  },
+  "family/bell-small-left": {
+    "file": "family-bell-small-left.webp",
+    "width": 49,
+    "height": 60,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      264,
+      99,
+      49,
+      60
+    ],
+    "kind": "bell",
+    "bytes": 3190
+  },
+  "family/bell-small-right": {
+    "file": "family-bell-small-right.webp",
+    "width": 50,
+    "height": 60,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      576,
+      99,
+      50,
+      60
+    ],
+    "kind": "bell",
+    "bytes": 3366
+  },
+  "family/frame": {
+    "file": "family-frame.webp",
+    "width": 900,
+    "height": 560,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      0,
+      0,
+      900,
+      560
+    ],
+    "kind": "frame-composite",
+    "bytes": 316782
+  },
+  "opening/scene": {
+    "file": "opening-scene.webp",
+    "width": 935,
+    "height": 680,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      0,
+      905,
+      935,
+      680
+    ],
+    "kind": "scene-composite",
+    "bytes": 535988
+  },
+  "family/garden": {
+    "file": "family-garden.webp",
+    "width": 900,
+    "height": 850,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      0,
+      750,
+      900,
+      850
+    ],
+    "kind": "scene-composite",
+    "bytes": 406504
+  },
+  "family/garden-left": {
+    "file": "family-garden-left.webp",
+    "width": 310,
+    "height": 850,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      0,
+      750,
+      310,
+      850
+    ],
+    "kind": "scene-composite",
+    "bytes": 224276
+  },
+  "family/garden-right": {
+    "file": "family-garden-right.webp",
+    "width": 190,
+    "height": 850,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      710,
+      750,
+      190,
+      850
+    ],
+    "kind": "scene-composite",
+    "bytes": 116882
+  },
+  "family/floor": {
+    "file": "family-floor.webp",
+    "width": 650,
+    "height": 270,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      150,
+      1330,
+      650,
+      270
+    ],
+    "kind": "scene-composite",
+    "bytes": 98378
+  },
+  "opening/ganesha": {
+    "file": "opening-ganesha.webp",
+    "width": 110,
+    "height": 129,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      412,
+      137,
+      110,
+      129
+    ],
+    "kind": "ganesha",
+    "bytes": 17450
+  },
+  "opening/letter-k": {
+    "file": "opening-letter-k.webp",
+    "width": 114,
+    "height": 107,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      380,
+      376,
+      114,
+      107
+    ],
+    "kind": "letter-k",
+    "bytes": 7730
+  },
+  "opening/letter-t": {
+    "file": "opening-letter-t.webp",
+    "width": 87,
+    "height": 100,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      463,
+      414,
+      87,
+      100
+    ],
+    "kind": "letter-t",
+    "bytes": 4932
+  },
+  "opening/botanical-wreath": {
+    "file": "opening-botanical-wreath.webp",
+    "width": 297,
+    "height": 301,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      316,
+      296,
+      297,
+      301
+    ],
+    "kind": "wreath",
+    "bytes": 38646
+  },
+  "opening/peacock-feather": {
+    "file": "opening-peacock-feather.webp",
+    "width": 118,
+    "height": 132,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      494,
+      398,
+      118,
+      132
+    ],
+    "kind": "feather",
+    "bytes": 13580
+  },
+  "opening/tamil-lettering": {
+    "file": "opening-tamil-lettering.webp",
+    "width": 615,
+    "height": 127,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      162,
+      690,
+      615,
+      127
+    ],
+    "kind": "tamil",
+    "bytes": 48754
+  },
+  "opening/divider-date": {
+    "file": "opening-divider-date.webp",
+    "width": 340,
+    "height": 66,
+    "source": "design/reference/opening-approved-original.png",
+    "sourceBox": [
+      298,
+      820,
+      340,
+      66
+    ],
+    "kind": "divider",
+    "bytes": 8996
+  },
+  "family/divider-intro": {
+    "file": "family-divider-intro.webp",
+    "width": 289,
+    "height": 43,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      311,
+      488,
+      289,
+      43
+    ],
+    "kind": "divider",
+    "bytes": 5758
+  },
+  "family/border-ornament": {
+    "file": "family-border-ornament.webp",
+    "width": 62,
+    "height": 120,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      35,
+      682,
+      62,
+      120
+    ],
+    "kind": "border",
+    "bytes": 4586
+  },
+  "family/flame-left": {
+    "file": "family-flame-left.webp",
+    "width": 22,
+    "height": 55,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      54,
+      915,
+      22,
+      55
+    ],
+    "kind": "flame",
+    "bytes": 1834
+  },
+  "family/flame-middle": {
+    "file": "family-flame-middle.webp",
+    "width": 15,
+    "height": 38,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      68,
+      933,
+      15,
+      38
+    ],
+    "kind": "flame",
+    "bytes": 738
+  },
+  "family/flame-right": {
+    "file": "family-flame-right.webp",
+    "width": 25,
+    "height": 48,
+    "source": "design/family/reference.png",
+    "sourceBox": [
+      93,
+      926,
+      25,
+      48
+    ],
+    "kind": "flame",
+    "bytes": 1208
+  }
+}

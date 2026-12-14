@@ -1,0 +1,10 @@
+{
+  "file": "test-tone.mp3",
+  "purpose": "Browser playback tests only; excluded from the Vercel public assets",
+  "source": "Locally generated 220 Hz sine tone, no third-party recording",
+  "sampleRate": 44100,
+  "channels": 1,
+  "durationSeconds": 6,
+  "bitRateKbps": 64,
+  "encoder": "lameenc 1.9.0"
+}

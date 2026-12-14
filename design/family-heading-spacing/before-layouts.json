@@ -1,0 +1,186 @@
+[
+  {
+    "width": 360,
+    "height": 640,
+    "boxes": {
+      ".family-layout": {
+        "y": 0,
+        "bottom": 640,
+        "height": 640
+      },
+      ".family-header": {
+        "y": 76.796875,
+        "bottom": 174.046875,
+        "height": 97.25
+      },
+      ".family-kicker": {
+        "y": 76.796875,
+        "bottom": 91.59375,
+        "height": 14.796875
+      },
+      ".family-heading": {
+        "y": 98.625,
+        "bottom": 174.046875,
+        "height": 75.421875
+      },
+      ".family-layout>.gold-divider": {
+        "y": 183.75,
+        "bottom": 196.546875,
+        "height": 12.796875
+      },
+      ".family-introduction": {
+        "y": 206.25,
+        "bottom": 243.78125,
+        "height": 37.53125
+      },
+      ".family-list": {
+        "y": 248.890625,
+        "bottom": 441.4375,
+        "height": 192.546875
+      },
+      ".family-blessing": {
+        "y": 473.625,
+        "bottom": 529.921875,
+        "height": 56.296875
+      }
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "boxes": {
+      ".family-layout": {
+        "y": 0,
+        "bottom": 844,
+        "height": 844
+      },
+      ".family-header": {
+        "y": 101.265625,
+        "bottom": 226.625,
+        "height": 125.359375
+      },
+      ".family-kicker": {
+        "y": 101.265625,
+        "bottom": 118.8125,
+        "height": 17.546875
+      },
+      ".family-heading": {
+        "y": 128.09375,
+        "bottom": 226.625,
+        "height": 98.53125
+      },
+      ".family-layout>.gold-divider": {
+        "y": 246.671875,
+        "bottom": 263.546875,
+        "height": 16.875
+      },
+      ".family-introduction": {
+        "y": 283.609375,
+        "bottom": 327.140625,
+        "height": 43.53125
+      },
+      ".family-list": {
+        "y": 333.890625,
+        "bottom": 576.578125,
+        "height": 242.6875
+      },
+      ".family-blessing": {
+        "y": 633.546875,
+        "bottom": 698.84375,
+        "height": 65.296875
+      }
+    }
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "boxes": {
+      ".family-layout": {
+        "y": 0,
+        "bottom": 932,
+        "height": 932
+      },
+      ".family-header": {
+        "y": 111.828125,
+        "bottom": 250.25,
+        "height": 138.421875
+      },
+      ".family-kicker": {
+        "y": 111.828125,
+        "bottom": 131.203125,
+        "height": 19.375
+      },
+      ".family-heading": {
+        "y": 141.453125,
+        "bottom": 250.25,
+        "height": 108.796875
+      },
+      ".family-layout>.gold-divider": {
+        "y": 272.625,
+        "bottom": 291.25,
+        "height": 18.625
+      },
+      ".family-introduction": {
+        "y": 313.625,
+        "bottom": 361.34375,
+        "height": 47.71875
+      },
+      ".family-list": {
+        "y": 368.796875,
+        "bottom": 636.765625,
+        "height": 267.96875
+      },
+      ".family-blessing": {
+        "y": 700.125,
+        "bottom": 771.703125,
+        "height": 71.578125
+      }
+    }
+  },
+  {
+    "width": 1440,
+    "height": 960,
+    "boxes": {
+      ".family-layout": {
+        "y": 0,
+        "bottom": 960,
+        "height": 960
+      },
+      ".family-header": {
+        "y": 220.796875,
+        "bottom": 333.953125,
+        "height": 113.15625
+      },
+      ".family-kicker": {
+        "y": 220.796875,
+        "bottom": 240.75,
+        "height": 19.953125
+      },
+      ".family-heading": {
+        "y": 251.296875,
+        "bottom": 333.953125,
+        "height": 82.65625
+      },
+      ".family-layout>.gold-divider": {
+        "y": 379.046875,
+        "bottom": 398.234375,
+        "height": 19.1875
+      },
+      ".family-introduction": {
+        "y": 443.328125,
+        "bottom": 468.09375,
+        "height": 24.765625
+      },
+      ".family-list": {
+        "y": 483.09375,
+        "bottom": 605.875,
+        "height": 122.78125
+      },
+      ".family-blessing": {
+        "y": 715.234375,
+        "bottom": 740,
+        "height": 24.765625
+      }
+    }
+  }
+]

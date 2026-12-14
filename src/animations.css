@@ -1,0 +1,25 @@
+@layer motion {
+/* Visible defaults survive animation failure; backwards fill ends naturally. */
+.page[data-entered=true] .enter{animation:gentle-entry .55s cubic-bezier(.2,.65,.3,1) var(--delay,0s) backwards}
+.page[data-entered=true] .cohesive-scene{animation-name:scene-entry}
+.page[data-entered=true] .signature-ink{animation-name:signature-entry;animation-duration:.85s}
+.page[data-entered=true] .enter-stack>*{animation:gentle-entry .55s ease backwards}
+.page[data-entered=true] .enter-stack>:nth-child(2){animation-delay:.08s}
+.page[data-entered=true] .enter-stack>:nth-child(3){animation-delay:.14s}
+.page[data-entered=true] .enter-stack>:nth-child(4){animation-delay:.2s}
+.page[data-entered=true] .enter-stack>:nth-child(n+5){animation-delay:.27s}
+.bell-swing{transform-origin:50% 6%;animation:bell-swing 8s ease-in-out 1.1s infinite}
+.frame-bell:nth-child(2n) .bell-swing{animation-duration:9.3s;animation-delay:1.5s}
+.leaf-breeze{transform-origin:45% 80%;animation:leaf-breeze 12s ease-in-out 1.2s infinite}
+.lamp-glow{animation:lamp-glow 2.1s ease-in-out infinite}
+.opening-explore svg{animation:explore-nudge 3s ease-in-out infinite}
+@keyframes gentle-entry{from{opacity:.05;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes scene-entry{from{opacity:.15}to{opacity:1}}
+@keyframes signature-entry{from{opacity:.1;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes bell-swing{0%,100%{rotate:-.45deg}50%{rotate:.45deg}}
+@keyframes leaf-breeze{0%,100%{rotate:0}50%{rotate:.4deg}}
+@keyframes lamp-glow{0%,100%{opacity:.45}45%{opacity:.8}70%{opacity:.55}}
+@keyframes explore-nudge{0%,100%{translate:0 0}50%{translate:0 3px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.invitation-experience{scroll-behavior:auto}}
+
+}

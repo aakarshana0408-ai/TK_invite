@@ -1,0 +1,695 @@
+[
+  {
+    "engine": "chromium",
+    "width": 360,
+    "height": 640,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640,
+        "bottom": 640
+      },
+      ".hero-ganesha": {
+        "x": 157.15625,
+        "y": 12,
+        "width": 45.6875,
+        "height": 43.515625,
+        "bottom": 55.515625
+      },
+      ".kt-monogram": {
+        "x": 116.75,
+        "y": 59.515625,
+        "width": 126.5,
+        "height": 128.203125,
+        "bottom": 187.71875
+      },
+      ".hero-wording": {
+        "x": 28.796875,
+        "y": 191.71875,
+        "width": 302.390625,
+        "height": 125.234375,
+        "bottom": 316.953125
+      },
+      ".hero-names": {
+        "x": 68.109375,
+        "y": 213.703125,
+        "width": 223.765625,
+        "height": 46.203125,
+        "bottom": 259.90625
+      },
+      ".hero-date-composition": {
+        "x": 34.84375,
+        "y": 284.59375,
+        "width": 290.28125,
+        "height": 64.6875,
+        "bottom": 349.28125
+      },
+      ".hero-tagline": {
+        "x": 67.96875,
+        "y": 361.703125,
+        "width": 224.046875,
+        "height": 21.25,
+        "bottom": 382.953125
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 316.953125,
+        "width": 360,
+        "height": 270.375,
+        "bottom": 587.328125
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 316.953125,
+        "width": 360,
+        "height": 261.8125,
+        "bottom": 578.765625
+      },
+      ".opening-explore": {
+        "x": 48.59375,
+        "y": 591.328125,
+        "width": 262.8125,
+        "height": 42.671875,
+        "bottom": 634
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 375,
+    "height": 667,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 667,
+        "bottom": 667
+      },
+      ".hero-ganesha": {
+        "x": 163.6875,
+        "y": 12,
+        "width": 47.609375,
+        "height": 45.34375,
+        "bottom": 57.34375
+      },
+      ".kt-monogram": {
+        "x": 122.296875,
+        "y": 61.34375,
+        "width": 130.390625,
+        "height": 132.140625,
+        "bottom": 193.484375
+      },
+      ".hero-wording": {
+        "x": 30,
+        "y": 197.484375,
+        "width": 315,
+        "height": 128.78125,
+        "bottom": 326.265625
+      },
+      ".hero-names": {
+        "x": 70.953125,
+        "y": 220.140625,
+        "width": 233.09375,
+        "height": 48.125,
+        "bottom": 268.265625
+      },
+      ".hero-date-composition": {
+        "x": 36.296875,
+        "y": 294.25,
+        "width": 302.390625,
+        "height": 67.015625,
+        "bottom": 361.265625
+      },
+      ".hero-tagline": {
+        "x": 75.46875,
+        "y": 371.015625,
+        "width": 224.046875,
+        "height": 21.25,
+        "bottom": 392.265625
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 326.265625,
+        "width": 375,
+        "height": 288.0625,
+        "bottom": 614.328125
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 326.265625,
+        "width": 375,
+        "height": 272.71875,
+        "bottom": 598.984375
+      },
+      ".opening-explore": {
+        "x": 55.03125,
+        "y": 618.328125,
+        "width": 264.9375,
+        "height": 42.671875,
+        "bottom": 661
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "height": 664,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 664,
+        "bottom": 664
+      },
+      ".hero-ganesha": {
+        "x": 171.296875,
+        "y": 12,
+        "width": 47.390625,
+        "height": 45.140625,
+        "bottom": 57.140625
+      },
+      ".kt-monogram": {
+        "x": 130.09375,
+        "y": 61.140625,
+        "width": 129.796875,
+        "height": 131.53125,
+        "bottom": 192.671875
+      },
+      ".hero-wording": {
+        "x": 31.203125,
+        "y": 196.671875,
+        "width": 327.59375,
+        "height": 130.515625,
+        "bottom": 327.1875
+      },
+      ".hero-names": {
+        "x": 73.796875,
+        "y": 219.25,
+        "width": 242.40625,
+        "height": 50.046875,
+        "bottom": 269.296875
+      },
+      ".hero-date-composition": {
+        "x": 37.75,
+        "y": 295.125,
+        "width": 314.484375,
+        "height": 66.734375,
+        "bottom": 361.859375
+      },
+      ".hero-tagline": {
+        "x": 82.96875,
+        "y": 371.9375,
+        "width": 224.046875,
+        "height": 21.25,
+        "bottom": 393.1875
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 327.1875,
+        "width": 390,
+        "height": 284.140625,
+        "bottom": 611.328125
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 327.1875,
+        "width": 390,
+        "height": 283.625,
+        "bottom": 610.8125
+      },
+      ".opening-explore": {
+        "x": 61.484375,
+        "y": 615.328125,
+        "width": 267.03125,
+        "height": 42.671875,
+        "bottom": 658
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "height": 844,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "bottom": 844
+      },
+      ".hero-ganesha": {
+        "x": 164.875,
+        "y": 12,
+        "width": 60.25,
+        "height": 57.390625,
+        "bottom": 69.390625
+      },
+      ".kt-monogram": {
+        "x": 97.9375,
+        "y": 88.796875,
+        "width": 194.109375,
+        "height": 196.71875,
+        "bottom": 285.515625
+      },
+      ".hero-wording": {
+        "x": 31.203125,
+        "y": 304.921875,
+        "width": 327.59375,
+        "height": 166.40625,
+        "bottom": 471.328125
+      },
+      ".hero-names": {
+        "x": 73.796875,
+        "y": 337.828125,
+        "width": 242.40625,
+        "height": 50.046875,
+        "bottom": 387.875
+      },
+      ".hero-date-composition": {
+        "x": 37.75,
+        "y": 429.21875,
+        "width": 314.484375,
+        "height": 82.140625,
+        "bottom": 511.359375
+      },
+      ".hero-tagline": {
+        "x": 58.78125,
+        "y": 521.453125,
+        "width": 272.421875,
+        "height": 25.828125,
+        "bottom": 547.28125
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 471.328125,
+        "width": 390,
+        "height": 311.5625,
+        "bottom": 782.890625
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 471.328125,
+        "width": 390,
+        "height": 283.625,
+        "bottom": 754.953125
+      },
+      ".opening-explore": {
+        "x": 61.484375,
+        "y": 791.328125,
+        "width": 267.03125,
+        "height": 42.671875,
+        "bottom": 834
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 393,
+    "height": 852,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 393,
+        "height": 852,
+        "bottom": 852
+      },
+      ".hero-ganesha": {
+        "x": 166.09375,
+        "y": 12,
+        "width": 60.8125,
+        "height": 57.921875,
+        "bottom": 69.921875
+      },
+      ".kt-monogram": {
+        "x": 98.515625,
+        "y": 89.515625,
+        "width": 195.953125,
+        "height": 198.578125,
+        "bottom": 288.09375
+      },
+      ".hero-wording": {
+        "x": 31.4375,
+        "y": 307.6875,
+        "width": 330.109375,
+        "height": 167.90625,
+        "bottom": 475.59375
+      },
+      ".hero-names": {
+        "x": 74.359375,
+        "y": 340.890625,
+        "width": 244.265625,
+        "height": 50.4375,
+        "bottom": 391.328125
+      },
+      ".hero-date-composition": {
+        "x": 38.046875,
+        "y": 433.0625,
+        "width": 316.890625,
+        "height": 82.828125,
+        "bottom": 515.890625
+      },
+      ".hero-tagline": {
+        "x": 58.96875,
+        "y": 526.171875,
+        "width": 275.046875,
+        "height": 26.09375,
+        "bottom": 552.265625
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 475.59375,
+        "width": 393,
+        "height": 315.21875,
+        "bottom": 790.8125
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 475.59375,
+        "width": 393,
+        "height": 285.8125,
+        "bottom": 761.40625
+      },
+      ".opening-explore": {
+        "x": 62.78125,
+        "y": 799.328125,
+        "width": 267.4375,
+        "height": 42.671875,
+        "bottom": 842
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 412,
+    "height": 915,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 412,
+        "height": 915,
+        "bottom": 915
+      },
+      ".hero-ganesha": {
+        "x": 173.328125,
+        "y": 12,
+        "width": 65.328125,
+        "height": 62.21875,
+        "bottom": 74.21875
+      },
+      ".kt-monogram": {
+        "x": 100.78125,
+        "y": 95.25,
+        "width": 210.4375,
+        "height": 213.265625,
+        "bottom": 308.515625
+      },
+      ".hero-wording": {
+        "x": 32.953125,
+        "y": 329.546875,
+        "width": 346.078125,
+        "height": 179.015625,
+        "bottom": 508.5625
+      },
+      ".hero-names": {
+        "x": 77.9375,
+        "y": 365.21875,
+        "width": 256.09375,
+        "height": 52.875,
+        "bottom": 418.09375
+      },
+      ".hero-date-composition": {
+        "x": 39.875,
+        "y": 462.90625,
+        "width": 332.234375,
+        "height": 87.703125,
+        "bottom": 550.609375
+      },
+      ".hero-tagline": {
+        "x": 58.3125,
+        "y": 562.890625,
+        "width": 295.34375,
+        "height": 28.015625,
+        "bottom": 590.90625
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 508.5625,
+        "width": 412,
+        "height": 344.625,
+        "bottom": 853.1875
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 508.5625,
+        "width": 412,
+        "height": 299.625,
+        "bottom": 808.1875
+      },
+      ".opening-explore": {
+        "x": 70.953125,
+        "y": 862.328125,
+        "width": 270.09375,
+        "height": 42.671875,
+        "bottom": 905
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 430,
+    "height": 932,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 932,
+        "bottom": 932
+      },
+      ".hero-ganesha": {
+        "x": 181.734375,
+        "y": 12,
+        "width": 66.53125,
+        "height": 63.375,
+        "bottom": 75.375
+      },
+      ".kt-monogram": {
+        "x": 107.8125,
+        "y": 96.796875,
+        "width": 214.359375,
+        "height": 217.234375,
+        "bottom": 314.03125
+      },
+      ".hero-wording": {
+        "x": 34.40625,
+        "y": 335.453125,
+        "width": 361.1875,
+        "height": 183.625,
+        "bottom": 519.078125
+      },
+      ".hero-names": {
+        "x": 81.359375,
+        "y": 371.765625,
+        "width": 267.265625,
+        "height": 55.1875,
+        "bottom": 426.953125
+      },
+      ".hero-date-composition": {
+        "x": 41.625,
+        "y": 472.59375,
+        "width": 346.734375,
+        "height": 88.859375,
+        "bottom": 561.453125
+      },
+      ".hero-tagline": {
+        "x": 64.546875,
+        "y": 574.421875,
+        "width": 300.890625,
+        "height": 28.53125,
+        "bottom": 602.953125
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 519.078125,
+        "width": 430,
+        "height": 350.9375,
+        "bottom": 870.015625
+      },
+      ".hero-scenery img": {
+        "x": 0,
+        "y": 519.078125,
+        "width": 430,
+        "height": 312.71875,
+        "bottom": 831.796875
+      },
+      ".opening-explore": {
+        "x": 78.6875,
+        "y": 879.328125,
+        "width": 272.625,
+        "height": 42.671875,
+        "bottom": 922
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "height": 960,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 960,
+        "bottom": 960
+      },
+      ".hero-ganesha": {
+        "x": 685.734375,
+        "y": 26,
+        "width": 68.515625,
+        "height": 65.265625,
+        "bottom": 91.265625
+      },
+      ".kt-monogram": {
+        "x": 609.59375,
+        "y": 113.265625,
+        "width": 220.796875,
+        "height": 223.765625,
+        "bottom": 337.03125
+      },
+      ".hero-wording": {
+        "x": 410,
+        "y": 359.03125,
+        "width": 620,
+        "height": 206.34375,
+        "bottom": 565.375
+      },
+      ".hero-names": {
+        "x": 490.59375,
+        "y": 396.4375,
+        "width": 458.796875,
+        "height": 74,
+        "bottom": 470.4375
+      },
+      ".hero-date-composition": {
+        "x": 537.5,
+        "y": 517.453125,
+        "width": 365,
+        "height": 91.65625,
+        "bottom": 609.109375
+      },
+      ".hero-tagline": {
+        "x": 565,
+        "y": 622.375,
+        "width": 309.984375,
+        "height": 29.390625,
+        "bottom": 651.765625
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 565.375,
+        "width": 1440,
+        "height": 331.421875,
+        "bottom": 896.796875
+      },
+      ".hero-scenery img": {
+        "x": 492.140625,
+        "y": 565.375,
+        "width": 455.703125,
+        "height": 331.421875,
+        "bottom": 896.796875
+      },
+      ".opening-explore": {
+        "x": 554.296875,
+        "y": 906.390625,
+        "width": 331.40625,
+        "height": 43.609375,
+        "bottom": 950
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "width": 1366,
+    "height": 768,
+    "boxes": {
+      ".hero-layout": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 768,
+        "bottom": 768
+      },
+      ".hero-ganesha": {
+        "x": 655.578125,
+        "y": 26,
+        "width": 54.828125,
+        "height": 52.21875,
+        "bottom": 78.21875
+      },
+      ".kt-monogram": {
+        "x": 594.6875,
+        "y": 95.875,
+        "width": 176.625,
+        "height": 179,
+        "bottom": 274.875
+      },
+      ".hero-wording": {
+        "x": 373,
+        "y": 292.53125,
+        "width": 620,
+        "height": 179.875,
+        "bottom": 472.40625
+      },
+      ".hero-names": {
+        "x": 453.59375,
+        "y": 322.46875,
+        "width": 458.796875,
+        "height": 74,
+        "bottom": 396.46875
+      },
+      ".hero-date-composition": {
+        "x": 500.5,
+        "y": 434.078125,
+        "width": 365,
+        "height": 75.625,
+        "bottom": 509.703125
+      },
+      ".hero-tagline": {
+        "x": 559.046875,
+        "y": 518,
+        "width": 247.90625,
+        "height": 23.515625,
+        "bottom": 541.515625
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 472.40625,
+        "width": 1366,
+        "height": 234.3125,
+        "bottom": 706.71875
+      },
+      ".hero-scenery img": {
+        "x": 521.90625,
+        "y": 472.40625,
+        "width": 322.171875,
+        "height": 234.3125,
+        "bottom": 706.71875
+      },
+      ".opening-explore": {
+        "x": 517.296875,
+        "y": 714.390625,
+        "width": 331.40625,
+        "height": 43.609375,
+        "bottom": 758
+      }
+    }
+  }
+]

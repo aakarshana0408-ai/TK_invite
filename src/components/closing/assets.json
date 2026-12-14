@@ -1,0 +1,277 @@
+{
+  "ganesha": {
+    "file": "ganesha.webp",
+    "width": 124,
+    "height": 151,
+    "sourceBox": [
+      418,
+      172,
+      124,
+      151
+    ]
+  },
+  "divider-ganesha": {
+    "file": "divider-ganesha.webp",
+    "width": 337,
+    "height": 59,
+    "sourceBox": [
+      311,
+      324,
+      337,
+      59
+    ]
+  },
+  "ampersand": {
+    "file": "ampersand.webp",
+    "width": 73,
+    "height": 77,
+    "sourceBox": [
+      483,
+      502,
+      73,
+      77
+    ]
+  },
+  "divider-names": {
+    "file": "divider-names.webp",
+    "width": 385,
+    "height": 50,
+    "sourceBox": [
+      283,
+      608,
+      385,
+      50
+    ]
+  },
+  "divider-message": {
+    "file": "divider-message.webp",
+    "width": 310,
+    "height": 42,
+    "sourceBox": [
+      321,
+      905,
+      310,
+      42
+    ]
+  },
+  "divider-thanks": {
+    "file": "divider-thanks.webp",
+    "width": 371,
+    "height": 61,
+    "sourceBox": [
+      289,
+      1102,
+      371,
+      61
+    ]
+  },
+  "family-rule-left": {
+    "file": "family-rule-left.webp",
+    "width": 101,
+    "height": 16,
+    "sourceBox": [
+      205,
+      441,
+      101,
+      16
+    ]
+  },
+  "family-rule-right": {
+    "file": "family-rule-right.webp",
+    "width": 100,
+    "height": 16,
+    "sourceBox": [
+      651,
+      441,
+      100,
+      16
+    ]
+  },
+  "thanks-rule-left": {
+    "file": "thanks-rule-left.webp",
+    "width": 109,
+    "height": 24,
+    "sourceBox": [
+      239,
+      1214,
+      109,
+      24
+    ]
+  },
+  "thanks-rule-right": {
+    "file": "thanks-rule-right.webp",
+    "width": 108,
+    "height": 24,
+    "sourceBox": [
+      581,
+      1214,
+      108,
+      24
+    ]
+  },
+  "thank-you": {
+    "file": "thank-you.webp",
+    "width": 234,
+    "height": 78,
+    "sourceBox": [
+      350,
+      1186,
+      234,
+      78
+    ]
+  },
+  "lotus-left": {
+    "file": "lotus-left.webp",
+    "width": 312,
+    "height": 720,
+    "sourceBox": [
+      0,
+      18,
+      312,
+      720
+    ]
+  },
+  "lotus-right": {
+    "file": "lotus-right.webp",
+    "width": 389,
+    "height": 369,
+    "sourceBox": [
+      552,
+      1104,
+      389,
+      369
+    ]
+  },
+  "lamp-high-flames": {
+    "file": "lamp-high-flames.webp",
+    "width": 121,
+    "height": 315,
+    "sourceBox": [
+      697,
+      0,
+      121,
+      315
+    ]
+  },
+  "lamp-high": {
+    "file": "lamp-high.webp",
+    "width": 121,
+    "height": 315,
+    "sourceBox": [
+      697,
+      0,
+      121,
+      315
+    ]
+  },
+  "lamp-low-flames": {
+    "file": "lamp-low-flames.webp",
+    "width": 126,
+    "height": 479,
+    "sourceBox": [
+      805,
+      0,
+      126,
+      479
+    ]
+  },
+  "lamp-low": {
+    "file": "lamp-low.webp",
+    "width": 126,
+    "height": 479,
+    "sourceBox": [
+      805,
+      0,
+      126,
+      479
+    ]
+  },
+  "silk": {
+    "file": "silk.webp",
+    "width": 941,
+    "height": 1460,
+    "sourceBox": [
+      0,
+      0,
+      941,
+      1460
+    ]
+  },
+  "footer-top": {
+    "file": "footer-top.webp",
+    "width": 941,
+    "height": 43,
+    "sourceBox": [
+      0,
+      1470,
+      941,
+      43
+    ]
+  },
+  "footer-bottom": {
+    "file": "footer-bottom.webp",
+    "width": 941,
+    "height": 100,
+    "sourceBox": [
+      0,
+      1571,
+      941,
+      100
+    ]
+  },
+  "footer-fill": {
+    "file": "footer-fill.webp",
+    "width": 941,
+    "height": 58,
+    "sourceBox": [
+      0,
+      1513,
+      941,
+      58
+    ]
+  },
+  "footer-flourish": {
+    "file": "footer-flourish.webp",
+    "width": 314,
+    "height": 30,
+    "sourceBox": [
+      372,
+      1534,
+      314,
+      30
+    ]
+  },
+  "share-frame": {
+    "file": "share-frame.webp",
+    "width": 387,
+    "height": 82,
+    "sourceBox": [
+      307,
+      1569,
+      387,
+      82
+    ]
+  },
+  "share-icon": {
+    "file": "share-icon.webp",
+    "width": 43,
+    "height": 46,
+    "sourceBox": [
+      359,
+      1587,
+      43,
+      46
+    ]
+  },
+  "music-ring": {
+    "file": "music-ring.webp",
+    "width": 91,
+    "height": 91,
+    "sourceBox": [
+      750,
+      1495,
+      91,
+      91
+    ]
+  }
+}

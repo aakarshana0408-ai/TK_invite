@@ -1,0 +1,20 @@
+@layer components {
+.cinematic-welcome{position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top),env(safe-area-inset-bottom),env(safe-area-inset-left),env(safe-area-inset-right));overflow:hidden;background:var(--ivory);transition:opacity 600ms ease;opacity:1;isolation:isolate}
+.cinematic-welcome[data-dismissed=true]{opacity:0;pointer-events:none}
+.welcome-composition{display:flex;flex-direction:column;align-items:center;gap:clamp(22px,3.5dvh,34px)}
+.welcome-gold-monogram{position:relative;isolation:isolate;width:min(54vw,31dvh,320px);aspect-ratio:1;line-height:0}
+.welcome-gold-monogram>img{display:block;width:100%;height:auto}
+.welcome-metallic-light{position:absolute;inset:0;pointer-events:none;mask-size:100% 100%;mask-repeat:no-repeat;-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat;background:linear-gradient(110deg,transparent 35%,#fffbe8aa 48%,transparent 61%);background-size:350% 100%;background-position:150% 0;opacity:0}
+.welcome-play{width:96px;height:46px;flex:none;display:flex;align-items:center;justify-content:center;gap:6px;padding:0;border:1px solid var(--gold);border-radius:6px;background:transparent;color:var(--gold);touch-action:manipulation}
+.welcome-play svg{display:block;width:20px;height:20px;fill:currentColor}
+.welcome-play span{font-family:'EB Garamond',Georgia,serif;font-size:.85rem;letter-spacing:.04em;line-height:1}
+.welcome-play:disabled{cursor:default}
+.welcome-play:focus-visible{outline:1px solid var(--gold);outline-offset:0}
+}
+@layer motion {
+@keyframes welcome-metallic-sweep{0%,12%{opacity:0;background-position:150% 0}19%{opacity:.3}31%{opacity:0;background-position:-70% 0}100%{opacity:0;background-position:-70% 0}}
+@keyframes welcome-play-fade{from{opacity:0}to{opacity:1}}
+.welcome-metallic-light{animation:welcome-metallic-sweep 9s ease 1s infinite}
+.welcome-play{animation:welcome-play-fade .85s ease .25s backwards}
+@media(prefers-reduced-motion:reduce){.cinematic-welcome,.cinematic-welcome *{animation:none!important;transition:none!important}}
+}

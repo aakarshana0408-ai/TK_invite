@@ -1,0 +1,19 @@
+node_modules/
+dist/
+test-results/
+test-results*/
+playwright-report/
+__pycache__/
+*.py[cod]
+*.log
+.env*
+!.env.example
+.DS_Store
+
+# Keep approved source artwork and test baselines, not generated review captures.
+design/**/*
+!design/**/
+!design/**/reference.png
+!design/reference/opening-approved-original.png
+!design/**/before-layouts.json
+!design/**/before-hashes.json

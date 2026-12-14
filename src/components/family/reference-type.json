@@ -1,0 +1,156 @@
+{
+  "kicker": {
+    "name": "kicker",
+    "text": "A UNION OF TWO FAMILIES",
+    "box": [
+      216,
+      216,
+      690,
+      253
+    ],
+    "character": ""
+  },
+  "together": {
+    "name": "together",
+    "text": "Together with",
+    "box": [
+      242,
+      310,
+      685,
+      391
+    ],
+    "character": ""
+  },
+  "our": {
+    "name": "our",
+    "text": "our",
+    "box": [
+      229,
+      411,
+      352,
+      476
+    ],
+    "character": ""
+  },
+  "intro-first": {
+    "name": "intro-first",
+    "text": "With the blessings of our parents, we warmly invite you",
+    "box": [
+      104,
+      539,
+      795,
+      581
+    ],
+    "character": ""
+  },
+  "intro-second": {
+    "name": "intro-second",
+    "text": "to celebrate our wedding.",
+    "box": [
+      288,
+      583,
+      614,
+      620
+    ],
+    "character": ""
+  },
+  "groom-label": {
+    "name": "groom-label",
+    "text": "GROOM’S FAMILY",
+    "box": [
+      296,
+      660,
+      615,
+      699
+    ],
+    "character": ""
+  },
+  "groom-father": {
+    "name": "groom-father",
+    "text": "A. Gnanakrishnasamy",
+    "box": [
+      227,
+      713,
+      686,
+      771
+    ],
+    "character": ""
+  },
+  "groom-mother": {
+    "name": "groom-mother",
+    "text": "& G. Radhadevi",
+    "box": [
+      285,
+      768,
+      630,
+      824
+    ],
+    "character": ""
+  },
+  "groom-location": {
+    "name": "groom-location",
+    "text": "Chulipuram",
+    "box": [
+      386,
+      831,
+      582,
+      881
+    ],
+    "character": ""
+  },
+  "bride-label": {
+    "name": "bride-label",
+    "text": "BRIDE’S FAMILY",
+    "box": [
+      302,
+      956,
+      615,
+      997
+    ],
+    "character": ""
+  },
+  "bride-father": {
+    "name": "bride-father",
+    "text": "V. Thamilmaran",
+    "box": [
+      278,
+      1007,
+      635,
+      1066
+    ],
+    "character": ""
+  },
+  "bride-mother": {
+    "name": "bride-mother",
+    "text": "& T. Sathiyaruby",
+    "box": [
+      268,
+      1063,
+      647,
+      1123
+    ],
+    "character": ""
+  },
+  "blessing-first": {
+    "name": "blessing-first",
+    "text": "Your gracious presence and blessings",
+    "box": [
+      259,
+      1259,
+      697,
+      1299
+    ],
+    "character": ""
+  },
+  "blessing-second": {
+    "name": "blessing-second",
+    "text": "will make our special day even more memorable.",
+    "box": [
+      206,
+      1301,
+      752,
+      1335
+    ],
+    "character": ""
+  }
+}
