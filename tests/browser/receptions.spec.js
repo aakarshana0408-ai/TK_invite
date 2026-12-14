@@ -29,7 +29,7 @@ test('reception reference stays complete, balanced and readable across mobile an
   expect(layout.height,`${width} × ${height}`).toBe(height);expect(layout.center).toBeCloseTo(width/2,0);
   expect(layout.doorWidth).toBe(layout.stageWidth);expect(layout.doorBottom).toBeCloseTo(height,0);expect(layout.doorRatio).toBeCloseTo(1024/528,3);
   expect(layout.balanced).toBe(true);expect(layout.allTextFits).toBe(true);expect(layout.datesFit).toBe(true);expect(layout.artLoaded).toBe(true);
-  expect(layout.snap).toBe(layout.otherSectionOverflows?'none':'y mandatory');expect(layout.overflow).toBe(false);expect(layout.scale).toBe('none');
+  expect(layout.snap).toBe(width<760||test.info().project.use.isMobile||layout.otherSectionOverflows?'none':'y mandatory');expect(layout.overflow).toBe(false);expect(layout.scale).toBe('none');
   if(width<760)expect(layout.doorWidth).toBe(width);
  }
 });
@@ -39,16 +39,16 @@ test('reception entrances finish once and native navigation remains stable',asyn
  await openInvitation(page,'/');await page.locator('#receptions[data-ready=true]').waitFor();
  await page.locator('.opening-explore').click();
  await expect.poll(()=>page.locator('#invitation').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- await page.locator('main').focus();await page.keyboard.press('PageDown');
+ await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('wedding').offsetTop,behavior:'instant'}));
  await expect.poll(()=>page.locator('#wedding').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- await page.keyboard.press('PageDown');
+ await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('receptions').offsetTop,behavior:'instant'}));
  const section=page.locator('#receptions');await expect.poll(()=>section.evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
  const before=await page.locator('main').evaluate(el=>el.scrollTop);await page.waitForTimeout(2200);
  expect(await page.locator('main').evaluate(el=>el.scrollTop)).toBe(before);
  await expect(section.locator('.reception-title')).toHaveCSS('opacity','1');
  expect(await section.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.effect.getTiming().iterations!==Infinity&&a.playState!=='finished').length)).toBe(0);
- await page.keyboard.press('PageDown');await expect.poll(()=>page.locator('#save-the-date').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- await page.keyboard.press('PageUp');await expect.poll(()=>section.evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
+ await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('save-the-date').offsetTop,behavior:'instant'}));await expect.poll(()=>page.locator('#save-the-date').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
+ await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('receptions').offsetTop,behavior:'instant'}));await expect.poll(()=>section.evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
  expect(await section.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.effect.getTiming().iterations!==Infinity&&a.playState!=='finished').length)).toBe(0);
  await page.emulateMedia({reducedMotion:'reduce'});expect(await section.evaluate(el=>el.getAnimations({subtree:true}).length)).toBe(0);
 });

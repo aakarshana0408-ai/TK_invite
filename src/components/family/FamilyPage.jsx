@@ -11,12 +11,10 @@ function useFamilyTextEntrance(ref){
   const observer=new IntersectionObserver(entries=>{
    for(const entry of entries){
     setObserved(true);
-    if(entry.intersectionRatio>=.18)setEntered(true);
-    else if(entry.intersectionRatio===0)setEntered(false);
+    if(entry.intersectionRatio>=.18){setEntered(true);observer.disconnect();break}
    }
-  // At an exact page boundary Chromium can report intersection at zero area.
-  // A distinct positive threshold ensures that complete exit still notifies us.
-  },{root:section.closest('.invitation-experience'),threshold:[0,Number.EPSILON,.18]});
+  // Once revealed, text stays visible during partial exits and return visits.
+  },{root:section.closest('.invitation-experience'),threshold:[0,.18]});
   observer.observe(section);
   return()=>observer.disconnect();
  },[ref]);

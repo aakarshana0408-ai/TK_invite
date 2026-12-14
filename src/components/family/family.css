@@ -48,7 +48,7 @@
 }
 
 @layer motion {
-/* Only text replays. Original decorative entrances keep their existing state. */
+/* Text and decorative entrances retain their state after the first reveal. */
 .family-page[data-family-observed=true] .family-reveal{animation:none}
 .family-page[data-family-observed=true][data-family-entered=false] .family-reveal{opacity:0;translate:0 6px}
 .family-page[data-family-observed=true][data-family-entered=true] .family-reveal{animation:family-text-entry .4s cubic-bezier(.2,.65,.3,1) var(--delay,0s) backwards}

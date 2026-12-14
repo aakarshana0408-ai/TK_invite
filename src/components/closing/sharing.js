@@ -19,9 +19,27 @@ export async function copyInvitationLink(url){
   if(!document.execCommand('copy'))throw new Error('Copy unavailable');
  }finally{field.remove();previousFocus?.focus?.({preventScroll:true})}
 }
-export const shareDetails={title:'Thirumaran & Keerthana — Wedding Invitation',text:'Join us in celebrating our wedding on 11th February 2027.'};
-export async function shareInvitation({url,nativeShare,copy}){
+export const invitationShareUrl='https://tkinvite.vercel.app/';
+export const shareDetails={text:`💐 *Wedding Invitation* 💐
+
+Together with our families, we warmly invite you to celebrate the wedding of
+
+*Thirumaran & Keerthana*
+
+11th February 2027
+Seerani Mahal, Sandilipay, Jaffna.
+
+Your presence and blessings would make our special day even more memorable.
+
+Explore our wedding invitation:
+https://tkinvite.vercel.app/
+
+With love,
+*Thirumaran & Keerthana*`};
+export async function shareInvitation({url,nativeShare,openWhatsApp,copy}){
  if(!url)return 'unpublished';
- if(nativeShare){try{await nativeShare({...shareDetails,url});return 'shared'}catch(error){if(error?.name==='AbortError')return 'cancelled'}}
- try{await copy(url);return 'copied'}catch{return 'failed'}
+ // The clickable URL is already in the message. A separate URL field can duplicate it.
+ if(nativeShare){try{await nativeShare({...shareDetails});return 'shared'}catch(error){if(error?.name==='AbortError')return 'cancelled'}}
+ try{if(openWhatsApp?.(`https://wa.me/?text=${encodeURIComponent(shareDetails.text)}`))return 'whatsapp'}catch{/* Preserve copying if WhatsApp cannot be opened. */}
+ try{await copy(shareDetails.text);return 'copied'}catch{return 'failed'}
 }

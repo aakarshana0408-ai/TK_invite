@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {wedding} from '../../config';
-import {getPublicInvitationUrl,shareInvitation,copyInvitationLink} from './sharing';
+import {invitationShareUrl,shareInvitation,copyInvitationLink} from './sharing';
 import assets from './assets.json';
 import './closing.css';
 
@@ -31,10 +31,12 @@ function ShareButton(){
  };
  const share=async()=>{
   if(busy)return;restoreFocus.current=document.activeElement===button.current;setBusy(true);setManualUrl('');
-  const url=getPublicInvitationUrl(window.location.href,import.meta.env.VITE_PUBLIC_INVITATION_URL,import.meta.env.VITE_SITE_URL);
-  const result=await shareInvitation({url,nativeShare:navigator.share?.bind(navigator),copy:copyInvitationLink});
+  const url=invitationShareUrl;
+  const result=await shareInvitation({url,nativeShare:navigator.share?.bind(navigator),copy:copyInvitationLink,openWhatsApp:target=>{
+   const popup=window.open(target,'_blank');if(!popup)return false;popup.opener=null;return true;
+  }});
   if(result==='failed')setManualUrl(url);
-  setMessage(({copied:'Invitation link copied.',shared:'Invitation shared.',unpublished:'Sharing will be available at the published invitation link.',failed:'Copy the invitation link below.'})[result]||'');setBusy(false);
+  setMessage(({copied:'Invitation message copied.',shared:'Invitation shared.',whatsapp:'Invitation ready in WhatsApp.',unpublished:'Sharing will be available at the published invitation link.',failed:'Copy the invitation link below.'})[result]||'');setBusy(false);
  };
  return <><button ref={button} className="closing-share" type="button" onClick={share} disabled={busy}><svg className="closing-share-icon" viewBox="0 0 30 32" aria-hidden="true"><path d="m8 16 14-10M8 16l14 10" fill="none" stroke="url(#closing-metal-gold)" strokeWidth="2.8"/><g fill="url(#closing-metal-gold)" stroke="#fff3ac" strokeWidth=".7"><circle cx="7" cy="16" r="5"/><circle cx="23" cy="5" r="5"/><circle cx="23" cy="27" r="5"/></g></svg><span className="closing-gold-text">Share Invitation</span></button><span className="closing-share-status" role="status" aria-live="polite">{message}{manualUrl&&<input className="closing-share-link" type="url" readOnly value={manualUrl} aria-label="Invitation link" onFocus={selectLink} onClick={selectLink}/>}</span></>;
 }

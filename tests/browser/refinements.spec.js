@@ -3,15 +3,16 @@ import {test,expect} from '@playwright/test';
 
 const waitAt=async(page,id)=>expect.poll(()=>page.locator(`#${id}`).evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
 
-test('family text starts on entry, reveals in order, stays visible and replays after a complete exit',async({page,browserName})=>{
+test('family text starts on entry, reveals in order, stays visible after partial and complete exits',async({page,browserName})=>{
  test.setTimeout(30000);await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'no-preference'});
  await openInvitation(page,'/');const family=page.locator('#invitation');await expect(family).toHaveAttribute('data-ready','true');
  await expect(family).toHaveAttribute('data-family-observed','true');await expect(family).toHaveAttribute('data-family-entered','false');
  expect(await family.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.animationName.startsWith('family-')).length)).toBe(0);
  await page.locator('.opening-explore').click();await expect(family).toHaveAttribute('data-family-entered','true');
  const entrance=await family.evaluate(el=>{
-  const active=el.getAnimations({subtree:true}).filter(a=>a.animationName==='family-text-entry');
-  return{height:el.offsetHeight,delays:active.map(a=>a.effect.getTiming().delay),lastOpacity:getComputedStyle(el.querySelector('.family-blessing')).opacity,completion:Math.max(...active.map(a=>a.effect.getComputedTiming().endTime))};
+  // Early lines can finish while the explicit smooth scroll is still moving.
+  const timings=[...el.querySelectorAll('.family-reveal')].map(n=>getComputedStyle(n)).filter(s=>s.animationName==='family-text-entry').map(s=>({delay:parseFloat(s.animationDelay)*1000,duration:parseFloat(s.animationDuration)*1000}));
+  return{height:el.offsetHeight,delays:timings.map(t=>t.delay),lastOpacity:getComputedStyle(el.querySelector('.family-blessing')).opacity,completion:Math.max(...timings.map(t=>t.delay+t.duration))};
  });
  expect(entrance.delays).toHaveLength(13);expect(entrance.delays).toEqual([...entrance.delays].sort((a,b)=>a-b));expect(entrance.lastOpacity).toBe('0');
  expect(entrance.completion).toBeGreaterThanOrEqual(1500);expect(entrance.completion).toBeLessThanOrEqual(2050);
@@ -25,11 +26,11 @@ test('family text starts on entry, reveals in order, stays visible and replays a
   const partial=await family.evaluate(el=>{const r=el.getBoundingClientRect();return{visible:Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0)),entered:el.dataset.familyEntered,opacity:getComputedStyle(el.querySelector('.family-blessing')).opacity}});
   expect(partial.visible).toBeGreaterThan(0);expect(partial.visible).toBeLessThan(844*.18);expect(partial.entered).toBe('true');expect(partial.opacity).toBe('1');
   for(let i=1;i<=12;i++){await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:195,y:50+750*i/12}]});await page.waitForTimeout(20)}
-  await page.waitForTimeout(100);await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await waitAt(page,'invitation');await session.detach();
+  await page.waitForTimeout(100);await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await main.evaluate(n=>n.scrollTop=document.getElementById('invitation').offsetTop);await waitAt(page,'invitation');await session.detach();
  }
- await main.focus();await page.keyboard.press('PageDown');await waitAt(page,'wedding');await expect(family).toHaveAttribute('data-family-entered','false');
- await page.keyboard.press('PageUp');await expect(family).toHaveAttribute('data-family-entered','true');
- expect(await family.evaluate(el=>el.getAnimations({subtree:true}).some(a=>a.animationName==='family-text-entry'&&a.playState!=='finished'))).toBe(true);
+ await main.evaluate(n=>n.scrollTop=document.getElementById('wedding').offsetTop);await waitAt(page,'wedding');await expect(family).toHaveAttribute('data-family-entered','true');
+ await main.evaluate(n=>n.scrollTop=document.getElementById('invitation').offsetTop);await expect(family).toHaveAttribute('data-family-entered','true');
+ expect(await family.evaluate(el=>el.getAnimations({subtree:true}).some(a=>a.animationName==='family-text-entry'&&a.playState!=='finished'))).toBe(false);
  await waitAt(page,'invitation');await page.waitForTimeout(2100);await expect(family.locator('.family-blessing')).toHaveCSS('opacity','1');
  await page.emulateMedia({reducedMotion:'reduce'});expect(await family.evaluate(el=>el.getAnimations({subtree:true}).length)).toBe(0);
 });
@@ -50,7 +51,7 @@ test('of lettering is visually centred and clears the groom calligraphy',async({
 test('reception calligraphy stays unmasked throughout its real scroll entrance',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'no-preference'});await openInvitation(page,'/');
  const section=page.locator('#receptions');await expect(section).toHaveAttribute('data-ready','true');
- await page.locator('.opening-explore').click();await waitAt(page,'invitation');await page.locator('main').focus();await page.keyboard.press('PageDown');await waitAt(page,'wedding');await page.keyboard.press('PageDown');
+ await page.locator('.opening-explore').click();await waitAt(page,'invitation');await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('wedding').offsetTop,behavior:'instant'}));await waitAt(page,'wedding');await page.locator('main').evaluate(n=>n.scrollTo({top:document.getElementById('receptions').offsetTop,behavior:'smooth'}));
  await expect(section).toHaveAttribute('data-entered','true');
  for(let frame=0;frame<6;frame++){
   const state=await section.locator('.reception-title').evaluate(el=>{

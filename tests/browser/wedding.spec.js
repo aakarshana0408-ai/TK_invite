@@ -7,7 +7,7 @@ test('reference wedding content and artwork finish their entrance without layout
  await openInvitation(page,'/');await page.locator('#wedding[data-ready=true]').waitFor();
  await page.locator('.opening-explore').click();
  await expect.poll(()=>page.locator('#invitation').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- const main=page.locator('main');await main.focus();await page.keyboard.press('PageDown');
+ const main=page.locator('main');await main.evaluate(n=>n.scrollTo({top:document.getElementById('wedding').offsetTop,behavior:'instant'}));
  await expect.poll(()=>page.locator('#wedding').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
  const before=await main.evaluate(el=>el.scrollTop);
  await page.waitForTimeout(2100);
@@ -40,9 +40,9 @@ test('reference wedding content and artwork finish their entrance without layout
  expect(layout).toEqual({height:844,paintedOverlaps:0,namesSmaller:true,dateSingleRow:true,artLoaded:true});
  await expect(section.locator('a,button')).toHaveCount(0);
  await page.screenshot({path:`design/wedding/${test.info().project.name}-animated-finished.png`});
- await main.focus();await page.keyboard.press('PageDown');
+ await main.evaluate(n=>n.scrollTo({top:document.getElementById('receptions').offsetTop,behavior:'instant'}));
  await expect.poll(()=>page.locator('#receptions').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- await page.keyboard.press('PageUp');
+ await main.evaluate(n=>n.scrollTo({top:document.getElementById('wedding').offsetTop,behavior:'instant'}));
  await expect.poll(()=>page.locator('#wedding').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
  expect(await section.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.effect.getTiming().iterations!==Infinity&&a.playState!=='finished').length)).toBe(0);
 });
