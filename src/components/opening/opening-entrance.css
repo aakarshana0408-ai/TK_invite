@@ -1,21 +1,21 @@
 @property --opening-wreath-angle{syntax:'<angle>';inherits:false;initial-value:0deg}
 
 @layer motion {
-.opening{--opening-details-at:2.85s}
+.opening{--opening-details-at:2.15s}
 /* The intro owns the start signal. Nothing can complete behind the video. */
 .opening[data-entered=false] :is(.enter,.hero-date){opacity:0}
 .page.opening :is(.opening-frame .enter,.hero-ganesha){animation:none!important;opacity:1}
 
 /* Decorations are ready behind the video. The lettering-to-feather sequence
-   lasts 2.85s (exactly .5s shorter), then all details reveal together in .8s.
+   lasts 2.15s, then all details reveal together in .8s (2.95s total).
    Only paint properties change; the approved layout stays in place. */
 .page.opening[data-entered=true] .enter{animation:opening-soft-reveal .8s cubic-bezier(.22,.61,.36,1) var(--opening-delay,var(--opening-details-at)) both}
 
-.page.opening[data-entered=true] :is(.monogram-letter-k,.monogram-letter-t){animation-name:opening-calligraphy;animation-duration:1s}
+.page.opening[data-entered=true] :is(.monogram-letter-k,.monogram-letter-t){animation-name:opening-calligraphy;animation-duration:.75s}
 .page.opening[data-entered=true] .monogram-letter-k{--opening-delay:0s}
-.page.opening[data-entered=true] .monogram-letter-t{--opening-delay:.05s}
-.page.opening[data-entered=true] .monogram-botanical-wreath{--opening-delay:1.1s;animation-name:opening-wreath-draw;animation-duration:1.2s;mask-image:conic-gradient(from -90deg,#000 max(0deg,calc(var(--opening-wreath-angle) - 3deg)),transparent var(--opening-wreath-angle));mask-repeat:no-repeat}
-.page.opening[data-entered=true] .monogram-peacock-feather{--opening-delay:2.3s;animation-duration:.55s}
+.page.opening[data-entered=true] .monogram-letter-t{--opening-delay:.04s}
+.page.opening[data-entered=true] .monogram-botanical-wreath{--opening-delay:.83s;animation-name:opening-wreath-draw;animation-duration:.9s;mask-image:conic-gradient(from -90deg,#000 max(0deg,calc(var(--opening-wreath-angle) - 3deg)),transparent var(--opening-wreath-angle));mask-repeat:no-repeat}
+.page.opening[data-entered=true] .monogram-peacock-feather{--opening-delay:1.73s;animation-duration:.42s}
 
 .page.opening[data-entered=true] .hero-names{animation-name:opening-calligraphy}
 .page.opening[data-entered=true] .hero-date{animation:opening-soft-reveal .8s cubic-bezier(.22,.61,.36,1) var(--opening-details-at) both}

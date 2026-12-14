@@ -48,16 +48,16 @@ for(const skip of [false,true])test(`${skip?'skipped':'complete'} intro immediat
  await fs.writeFile(`design/intro-timing/${info.project.name}-${skip?'skip':'natural'}-timeline.json`,JSON.stringify(result,null,2));
  const starts=layers.map(selector=>result.events.find(e=>e.type==='start'&&e.target.split(' ').includes(selector.split(' ').at(-1).slice(1))));
  expect(starts.every(Boolean)).toBe(true);
- const stageDelays=[0,.05,1.1,2.3,2.85,2.85,2.85,2.85,2.85];
+ const stageDelays=[0,.04,.83,1.73,2.15,2.15,2.15,2.15,2.15];
  // Native media decoding and screenshots can defer event delivery on Windows.
  // Assert the browser's actual animation clock, then independently check order.
  schedule.forEach((stage,index)=>{expect(stage.delay).toBeCloseTo(stageDelays[index]*1000,3);expect(Math.abs(stage.start-schedule[0].start)).toBeLessThan(100)});
- expect(3350-schedule[3].endTime).toBeCloseTo(500,3);
+ expect(schedule[3].endTime).toBeCloseTo(2150,3);
  expect(Math.max(...schedule.slice(4).map(stage=>stage.endTime))-schedule[4].delay).toBeCloseTo(800,3);
  for(let index=1;index<4;index++)expect(starts[index].at).toBeGreaterThanOrEqual(starts[index-1].at);
  expect(Math.max(...starts.slice(4).map(e=>e.at))-Math.min(...starts.slice(4).map(e=>e.at))).toBeLessThan(100);
  const final=result.events.find(e=>e.type==='end'&&e.name==='opening-explore-reveal');
- expect(schedule.at(-1).endTime).toBeCloseTo(3650,3);expect(final.at-result.reveal).toBeGreaterThanOrEqual(3500);expect(final.at-result.reveal).toBeLessThan(5500);
+ expect(schedule.at(-1).endTime).toBeCloseTo(2950,3);expect(final.at-result.reveal).toBeGreaterThanOrEqual(2800);expect(final.at-result.reveal).toBeLessThan(4500);
  expect(result.samples.every(s=>s.decorations.every(d=>d.opacity===1&&d.loaded))).toBe(true);
  if(!skip){
   expect(result.reveal).toBeGreaterThanOrEqual(result.ended);

@@ -22,7 +22,7 @@ for(const {width,height,boxes} of before)test(`ornamental opening date fits ${wi
 
 test('opening date reveals together at its coordinated timeline stage and respects reduced motion',async({page})=>{
  await page.emulateMedia({reducedMotion:'no-preference'});await openInvitation(page,'/');await page.locator('#welcome[data-entered=true]').waitFor();
- await expect(page.locator('.hero-date')).toHaveCSS('animation-delay','2.85s');
+ await expect(page.locator('.hero-date')).toHaveCSS('animation-delay','2.15s');
  await expect(page.locator('.hero-date')).toHaveCSS('opacity','1',{timeout:8000});
  for(const selector of ['.hero-date-weekday','.hero-date-month','.hero-date-day','.hero-date-year'])await expect(page.locator(selector)).toHaveCSS('opacity','1');
  expect(await page.locator('.hero-date').evaluate(n=>n.getAnimations({subtree:true}).filter(a=>a.playState!=='finished').length)).toBe(0);
