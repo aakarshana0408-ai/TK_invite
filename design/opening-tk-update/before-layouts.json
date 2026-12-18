@@ -1,0 +1,188 @@
+[
+  {
+    "name": "android",
+    "boxes": {
+      ".hero-ganesha": {
+        "x": 164.875,
+        "y": 12,
+        "width": 60.25,
+        "height": 57.390625
+      },
+      ".kt-monogram": {
+        "x": 97.9375,
+        "y": 88.796875,
+        "width": 194.109375,
+        "height": 196.71875
+      },
+      ".hero-names": {
+        "x": 73.796875,
+        "y": 337.828125,
+        "width": 242.40625,
+        "height": 50.046875
+      },
+      ".hero-date": {
+        "x": 37.75,
+        "y": 429.21875,
+        "width": 314.484375,
+        "height": 23.03125
+      },
+      ".hero-tagline": {
+        "x": 58.78125,
+        "y": 521.453125,
+        "width": 272.421875,
+        "height": 25.828125
+      },
+      ".opening-explore": {
+        "x": 61.484375,
+        "y": 557.40625,
+        "width": 267.03125,
+        "height": 42.671875
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 471.328125,
+        "width": 390,
+        "height": 372.671875
+      }
+    },
+    "screenshots": {
+      "welcome": "ddf58561575fe145a3e59280b294c8eb5ecdb8a1849ca9fca579caf42563e3ff",
+      "invitation": "51977bd1a78acc5daa0094fb7e9e17412dd32af10d560d553afb960c24cf45ed",
+      "wedding": "9b382edcc77ae921cf6d76f4a0e49fca003634dc5b80d2b852617cd139529784",
+      "receptions": "6b51b2795bc17055a9b894d3a82a3d922e2bb5f5d0bdd98537a7b2e1eb82f557",
+      "save-the-date": "42ecd6464b94bc33c9c566263ee0b07ddbeacc0d974fa9112c14a1c1ef437f62",
+      "venue": "90ba7dae407fc8be3f5191ff1ea90db79e337300adacf556b8b6c54c9a28c081",
+      "with-love": "0e8b6f601f54f2f5af1eea04b80d5531dba1462d348b8d97a8f5e89318323f8b"
+    },
+    "fit": {
+      "height": 844,
+      "viewport": 844,
+      "overflow": false,
+      "images": true
+    }
+  },
+  {
+    "name": "iphone",
+    "boxes": {
+      ".hero-ganesha": {
+        "x": 164.875,
+        "y": 12,
+        "width": 60.25,
+        "height": 57.390625
+      },
+      ".kt-monogram": {
+        "x": 97.9375,
+        "y": 88.796875,
+        "width": 194.109375,
+        "height": 196.71875
+      },
+      ".hero-names": {
+        "x": 73.796875,
+        "y": 337.828125,
+        "width": 242.40625,
+        "height": 50.046875
+      },
+      ".hero-date": {
+        "x": 37.75,
+        "y": 429.21875,
+        "width": 314.484375,
+        "height": 23.03125
+      },
+      ".hero-tagline": {
+        "x": 58.734375,
+        "y": 521.453125,
+        "width": 272.515625,
+        "height": 25.828125
+      },
+      ".opening-explore": {
+        "x": 61.5,
+        "y": 557.40625,
+        "width": 267.03125,
+        "height": 42.671875
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 471.328125,
+        "width": 390,
+        "height": 372.671875
+      }
+    },
+    "screenshots": {
+      "welcome": "882a68042f76f7e3ed1f55b08bc2b4c3b0b012d44d240e6bbf82f794d90ce53b",
+      "invitation": "bec9b8232b7f048e32cea71513a7a8c910ab14c4afa6c4b7c6ff220c14914206",
+      "wedding": "c12a495392455b28a8fd32141b115b5c6bb269c979385f39c0a1d5fd7b9e3c7a",
+      "receptions": "f7b2209d720a47acae10ecd073a53e68cda6e06d80d80b1c638823cceae5fbe0",
+      "save-the-date": "5092efa6fddea223fc1585da9b89451ee90ce49e5565cea87b51f96a7e9e3b2f",
+      "venue": "be88786b5c21b0a470dd4e68ef6ba15579d6cca47e182e13bd6316b9eca0b304",
+      "with-love": "4de886c60839162be4e883d972cc3d7c4001a1835102af446182c071c1f88669"
+    },
+    "fit": {
+      "height": 844,
+      "viewport": 844,
+      "overflow": false,
+      "images": true
+    }
+  },
+  {
+    "name": "desktop",
+    "boxes": {
+      ".hero-ganesha": {
+        "x": 685.734375,
+        "y": 26,
+        "width": 68.515625,
+        "height": 65.265625
+      },
+      ".kt-monogram": {
+        "x": 609.59375,
+        "y": 113.265625,
+        "width": 220.796875,
+        "height": 223.765625
+      },
+      ".hero-names": {
+        "x": 490.59375,
+        "y": 396.4375,
+        "width": 458.796875,
+        "height": 74
+      },
+      ".hero-date": {
+        "x": 537.5,
+        "y": 517.453125,
+        "width": 365,
+        "height": 26.203125
+      },
+      ".hero-tagline": {
+        "x": 565,
+        "y": 622.375,
+        "width": 309.984375,
+        "height": 29.390625
+      },
+      ".opening-explore": {
+        "x": 554.296875,
+        "y": 663.28125,
+        "width": 331.40625,
+        "height": 43.609375
+      },
+      ".hero-scenery": {
+        "x": 0,
+        "y": 565.375,
+        "width": 1440,
+        "height": 394.625
+      }
+    },
+    "screenshots": {
+      "welcome": "b3b20e3a5c6ae02bd3dd5fb519d3d08716a865b3960b6d23e82a9ebd259ce5e6",
+      "invitation": "4a08a5f9899c00c3920729e6444a6e2a618e3041f8df854b50a441c6768a0eeb",
+      "wedding": "d71e91c0cf36223c975e35cb165261913822429f3d5ff559135cbdc9d954a73f",
+      "receptions": "8c9e3bc3d2bed4b7c173c1383c99012b829fa1c5e513dc7b9b947eb8819dfd06",
+      "save-the-date": "f3a395b0033736c770123d10eba2914585a99493b9242fa68aad214dcae757ac",
+      "venue": "bd57658241a10b36c675343449f63f48069f67dedf622bf0f3048270f35b7794",
+      "with-love": "ddacb28dd2084a1cb653a4c4ebe83bcae00ac8e7c0c1a9cac0e555fe53275365"
+    },
+    "fit": {
+      "height": 960,
+      "viewport": 960,
+      "overflow": false,
+      "images": true
+    }
+  }
+]

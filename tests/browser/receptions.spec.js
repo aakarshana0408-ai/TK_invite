@@ -9,9 +9,10 @@ test('reception reference stays complete, balanced and readable across mobile an
   await page.setViewportSize({width,height});await openInvitation(page,'/');await page.locator('#receptions[data-ready=true]').waitFor();
   const section=page.locator('#receptions');await section.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
   await expect(section.getByRole('heading',{name:'Reception Celebrations',exact:true})).toBeVisible();
-  await expect(section.getByRole('heading',{name:'House Reception',exact:true})).toHaveCount(1);
+  await expect(section.getByRole('heading',{name:'House Reception',exact:true})).toHaveCount(0);
+  await expect(section.locator('.reception-house,[data-reception-art=divider-wide],[data-reception-art=divider-house]')).toHaveCount(0);
   await expect(section.locator('.reception-title img')).toHaveCount(0);
-  await expect(section.locator('.reception-host')).toHaveText(['Groom’s','Bride’s']);
+  await expect(section.locator('.reception-host')).toHaveText(['At Groom’s House','At Bride’s House']);
   await expect(section.locator('time')).toHaveText(['Friday,12 February 2027','Saturday,13 February 2027']);
   for(const[i,event]of wedding.receptions.entries()){
    const column=section.locator('.reception-column').nth(i);
@@ -29,6 +30,16 @@ test('reception reference stays complete, balanced and readable across mobile an
   expect(layout.height,`${width} × ${height}`).toBe(height);expect(layout.center).toBeCloseTo(width/2,0);
   expect(layout.doorWidth).toBe(layout.stageWidth);expect(layout.doorBottom).toBeCloseTo(height,0);expect(layout.doorRatio).toBeCloseTo(1024/528,3);
   expect(layout.balanced).toBe(true);expect(layout.allTextFits).toBe(true);expect(layout.datesFit).toBe(true);expect(layout.artLoaded).toBe(true);
+  const headingsFit=await section.locator('.reception-host').evaluateAll(nodes=>nodes.every(n=>{
+   const column=n.closest('article').getBoundingClientRect(),ctx=document.createElement('canvas').getContext('2d');
+   return [...n.children].every(line=>{
+    const style=getComputedStyle(line),r=line.getBoundingClientRect();ctx.font=`${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    const ink=ctx.measureText(line.textContent),start=r.left+(r.width-ink.width)/2;
+    return start-ink.actualBoundingBoxLeft>=column.left-1&&start+ink.actualBoundingBoxRight<=column.right+1;
+   })&&n.getBoundingClientRect().bottom<=n.nextElementSibling.getBoundingClientRect().top;
+  }));
+  expect(headingsFit).toBe(true);
+  expect(await section.locator('.reception-fact dd>span[aria-hidden=true]').allTextContents()).toEqual(['Chulipuram','Chulipuram']);
   expect(layout.snap).toBe(width<760||test.info().project.use.isMobile||layout.otherSectionOverflows?'none':'y mandatory');expect(layout.overflow).toBe(false);expect(layout.scale).toBe('none');
   if(width<760)expect(layout.doorWidth).toBe(width);
  }

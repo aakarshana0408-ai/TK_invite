@@ -34,12 +34,13 @@ test('countdown ticks without moving columns, restarting art or mutating other p
  await page.clock.setFixedTime(new Date('2027-02-11T02:59:51Z'));await expect(page.locator('.countdown-number').last()).toHaveText('09');
  expect(await geometry()).toEqual(before);expect(await page.evaluate(()=>({other:window.otherMutations,art:window.artMutations}))).toEqual({other:0,art:0});expect(await page.locator('main').evaluate(n=>n.scrollTop)).toBe(scroll);
  const last=await page.locator('.countdown-number').last().textContent();await page.clock.setSystemTime(new Date('2027-02-11T02:59:52Z'));await expect(page.locator('.countdown-number').last()).not.toHaveText(last);
- await page.clock.setFixedTime(new Date('2027-02-11T03:00:00Z'));await expect(page.getByRole('status')).toHaveText('The Wedding Day Is Here');await expect(page.locator('.countdown-number')).toHaveCount(0);await expect(page.locator('.save-countdown-frame')).toBeInViewport();
+ await page.clock.setFixedTime(new Date('2027-02-11T03:00:00Z'));await expect(page.locator('#save-the-date').getByRole('status')).toHaveText('The Wedding Day Is Here');await expect(page.locator('.countdown-number')).toHaveCount(0);await expect(page.locator('.save-countdown-frame')).toBeInViewport();
 });
 
 test('source lettering, equal names and complete countdown fit compact mobile and portrait desktop',async({page})=>{
  for(const viewport of [{width:390,height:664},{width:1440,height:960}]){
   await page.setViewportSize(viewport);await ready(page);await go(page,'save-the-date');
+  await expect(page.locator('.save-name')).toHaveText(['THIRU','KHEERTHY']);
   const layout=await page.locator('#save-the-date').evaluate(el=>{
    const main=el.closest('main'),stage=el.querySelector('.save-stage').getBoundingClientRect();
    return{height:el.offsetHeight,snap:getComputedStyle(main).scrollSnapType,center:stage.left+stage.width/2,scrollWidth:main.scrollWidth,clientWidth:main.clientWidth,
@@ -47,6 +48,6 @@ test('source lettering, equal names and complete countdown fit compact mobile an
     proportions:[...el.querySelectorAll('img')].every(n=>{const r=n.getBoundingClientRect();return Math.abs(r.width/r.height-n.naturalWidth/n.naturalHeight)<.01}),
     names:[...el.querySelectorAll('.save-name')].map(n=>({font:getComputedStyle(n).fontSize,weight:getComputedStyle(n).fontWeight,center:n.getBoundingClientRect().left+n.getBoundingClientRect().width/2}))};
   });
-  expect(layout.height).toBe(viewport.height);expect(layout.snap).toBe(viewport.width<760||test.info().project.use.isMobile?'none':'y mandatory');expect(layout.visible).toBe(true);expect(layout.proportions).toBe(true);expect(layout.center).toBeCloseTo(viewport.width/2,0);expect(layout.scrollWidth).toBe(layout.clientWidth);expect(layout.names[0]).toEqual(layout.names[1]);
+  expect(layout.height).toBe(viewport.height);expect(layout.snap).toBe(viewport.width<760||test.info().project.use.isMobile?'none':'y mandatory');expect(layout.visible).toBe(true);expect(layout.proportions).toBe(true);expect(layout.center).toBeCloseTo(viewport.width/2,0);expect(layout.scrollWidth).toBe(layout.clientWidth);expect(layout.names[0].font).toBe(layout.names[1].font);expect(layout.names[0].weight).toBe(layout.names[1].weight);expect(Math.abs(layout.names[0].center-layout.names[1].center)).toBeLessThan(.1);
  }
 });

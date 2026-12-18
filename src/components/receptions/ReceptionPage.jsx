@@ -38,16 +38,11 @@ export default function ReceptionPage(){
      <h2 id="receptions-title" className="reception-title"><span className="reception-title-line" style={{'--delay':'.16s'}}>Reception</span><span className="reception-title-line" style={{'--delay':'.32s'}}>Celebrations</span></h2>
      <Art name="heading-swash" className="reception-title-swash" delay={.36}/>
     </header>
-    <div className="reception-house">
-     <Art name="divider-wide" className="reception-rule divider-wide" delay={.32}/>
-     <Reveal as="h3" className="reception-house-title" delay={.4}>House Reception</Reveal>
-     <Art name="divider-house" className="reception-rule divider-house" delay={.48}/>
-    </div>
     <div className="reception-columns">
      <Art name="divider-vertical" className="reception-vertical" delay={.6}/>
      {wedding.receptions.map((event,i)=><article className="reception-column" key={event.day} aria-labelledby={`reception-host-${i}`}>
       <Art name={i===0?'turban':'bride-flower'} className="reception-host-ornament" delay={.48+i*.1}/>
-      <Reveal as="h4" id={`reception-host-${i}`} className="reception-host" delay={.55+i*.1}>{i===0?'Groom’s':'Bride’s'}</Reveal>
+      <Reveal as="h4" id={`reception-host-${i}`} className="reception-host" delay={.55+i*.1}><span>{i===0?'At Groom’s':'At Bride’s'}</span>{' '}<span>House</span></Reveal>
       <Art name="divider-host" className="reception-rule divider-host" delay={.6+i*.1}/>
       <dl className="reception-facts">
        <Reveal className="reception-fact" delay={.68+i*.1}><dt><span className="sr-only">Date</span><Art name="calendar" delay={.68+i*.1}/></dt><dd><time dateTime={`2027-02-${event.day}`}><span>{event.date.split(',')[0]},</span><span>{event.day} {wedding.monthYearLabel}</span></time></dd></Reveal>

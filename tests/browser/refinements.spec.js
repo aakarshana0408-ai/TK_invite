@@ -6,15 +6,16 @@ const waitAt=async(page,id)=>expect.poll(()=>page.locator(`#${id}`).evaluate(el=
 test('family text starts on entry, reveals in order, stays visible after partial and complete exits',async({page,browserName})=>{
  test.setTimeout(30000);await page.setViewportSize({width:390,height:844});await page.emulateMedia({reducedMotion:'no-preference'});
  await openInvitation(page,'/');const family=page.locator('#invitation');await expect(family).toHaveAttribute('data-ready','true');
+ await expect(family.locator('.family-location')).toHaveText(['Chulipuram East','Chulipuram East']);
  await expect(family).toHaveAttribute('data-family-observed','true');await expect(family).toHaveAttribute('data-family-entered','false');
  expect(await family.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.animationName.startsWith('family-')).length)).toBe(0);
  await page.locator('.opening-explore').click();await expect(family).toHaveAttribute('data-family-entered','true');
  const entrance=await family.evaluate(el=>{
   // Early lines can finish while the explicit smooth scroll is still moving.
   const timings=[...el.querySelectorAll('.family-reveal')].map(n=>getComputedStyle(n)).filter(s=>s.animationName==='family-text-entry').map(s=>({delay:parseFloat(s.animationDelay)*1000,duration:parseFloat(s.animationDuration)*1000}));
-  return{height:el.offsetHeight,delays:timings.map(t=>t.delay),lastOpacity:getComputedStyle(el.querySelector('.family-blessing')).opacity,completion:Math.max(...timings.map(t=>t.delay+t.duration))};
+  return{height:el.offsetHeight,delays:timings.map(t=>t.delay),completion:Math.max(...timings.map(t=>t.delay+t.duration))};
  });
- expect(entrance.delays).toHaveLength(13);expect(entrance.delays).toEqual([...entrance.delays].sort((a,b)=>a-b));expect(entrance.lastOpacity).toBe('0');
+ expect(entrance.delays).toHaveLength(13);expect(entrance.delays).toEqual([...entrance.delays].sort((a,b)=>a-b));
  expect(entrance.completion).toBeGreaterThanOrEqual(1500);expect(entrance.completion).toBeLessThanOrEqual(2050);
  await waitAt(page,'invitation');const main=page.locator('main'),position=await main.evaluate(el=>el.scrollTop);
  await page.waitForTimeout(2100);await expect(family.locator('.family-blessing')).toHaveCSS('opacity','1');

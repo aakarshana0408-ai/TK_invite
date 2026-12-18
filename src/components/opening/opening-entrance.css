@@ -12,8 +12,8 @@
 .page.opening[data-entered=true] .enter{animation:opening-soft-reveal .8s cubic-bezier(.22,.61,.36,1) var(--opening-delay,var(--opening-details-at)) both}
 
 .page.opening[data-entered=true] :is(.monogram-letter-k,.monogram-letter-t){animation-name:opening-calligraphy;animation-duration:.75s}
-.page.opening[data-entered=true] .monogram-letter-k{--opening-delay:0s}
-.page.opening[data-entered=true] .monogram-letter-t{--opening-delay:.04s}
+.page.opening[data-entered=true] .monogram-letter-t{--opening-delay:0s}
+.page.opening[data-entered=true] .monogram-letter-k{--opening-delay:.04s}
 .page.opening[data-entered=true] .monogram-botanical-wreath{--opening-delay:.83s;animation-name:opening-wreath-draw;animation-duration:.9s;mask-image:conic-gradient(from -90deg,#000 max(0deg,calc(var(--opening-wreath-angle) - 3deg)),transparent var(--opening-wreath-angle));mask-repeat:no-repeat}
 .page.opening[data-entered=true] .monogram-peacock-feather{--opening-delay:1.73s;animation-duration:.42s}
 

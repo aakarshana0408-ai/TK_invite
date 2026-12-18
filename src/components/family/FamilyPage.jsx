@@ -26,7 +26,7 @@ function FamilyDetails({side,label,delay}){
  return <div className={`family-detail family-${side}`}>
   <Reveal as="h3" className="family-label family-reveal" delay={delay}>{label}</Reveal>
   <div className="family-parents"><Reveal as="p" className="family-reveal" delay={delay+.11}>{parents[0]}</Reveal><Reveal as="p" className="family-reveal" delay={delay+.22}>&amp; {parents[1]}</Reveal></div>
-  <Reveal as="p" className="family-location family-reveal" delay={delay+.34}><LocationPin/>Chulipuram</Reveal>
+  <Reveal as="p" className="family-location family-reveal" delay={delay+.34}><LocationPin/>Chulipuram East</Reveal>
  </div>;
 }
 

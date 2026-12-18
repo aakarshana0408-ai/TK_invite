@@ -47,9 +47,9 @@ export default function SaveDatePage(){
    <div className="save-garlands" aria-hidden="true"><Art name="garland-left" className="save-garland save-garland-left" delay={.12}/><Art name="garland-right" className="save-garland save-garland-right" delay={.12}/></div>
    <div className="save-wording">
     <h2 id="save-the-date-title" className="save-heading"><span className="sr-only">save the date</span><Art name="save-the-date" className="save-handwriting" delay={.2}/></h2>
-    <p className="save-name save-reveal" style={{'--save-delay':'.48s'}}>THIRUMARAN</p>
+    <p className="save-name save-reveal" style={{'--save-delay':'.48s'}}>THIRU</p>
     <div className="save-and-row save-reveal" style={{'--save-delay':'.64s'}}><span className="save-and-line"/><span className="save-and"><span className="sr-only">and</span><Art name="and" delay={.64}/></span><span className="save-and-line"/></div>
-    <p className="save-name save-reveal" style={{'--save-delay':'.8s'}}>KEERTHANA</p>
+    <p className="save-name save-reveal" style={{'--save-delay':'.8s'}}>KHEERTHY</p>
     <time className="save-date-row save-reveal" dateTime="2027-02-11" style={{'--save-delay':'.96s'}}><span>FEBRUARY</span><strong>11</strong><span>2027</span></time>
     <Art name="lotus-divider" className="save-lotus-divider" delay={1.08}/>
    </div>

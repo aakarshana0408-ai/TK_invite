@@ -1,0 +1,797 @@
+[
+  {
+    "name": "compact",
+    "screenshots": {
+      "welcome": "8607b5333db214466169021d83485f2b3a0d9ac542036ecc7f304f6c14887289",
+      "invitation": "e462920d7db34da543ae2e69c5f7a4ebfa647a5a7c07155261f78a89b8a0846c",
+      "wedding": "4b3f766c7aceb1b875512e20119dbfed471b1c94cf94c9bdaf9f933b17a03119",
+      "receptions": "474fd8ffccfec785d478d8cbfade77279900471b888b4d968528fc4dcf44af8c",
+      "save-the-date": "396c983c16fe6f98e4de5d28b22ae558cfed74b5d6cd5a4a1434c12c540ab24b",
+      "venue": "4f9f2d09a13005d0f09f46dbfa2c220af149ef9b347a8b153b8799463156161a",
+      "with-love": "0a8918dfa0adb255edd6ee9212cd8bfcd039861282ff34d42846af49841dcf7c"
+    },
+    "art": {
+      "invitation": [
+        {
+          "src": "/assets/invitation/family-frame.webp",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 224
+        },
+        {
+          "src": "/assets/invitation/family-bell-left.webp",
+          "x": 24.390625,
+          "y": 90.390625,
+          "width": 29.1875,
+          "height": 39.171875
+        },
+        {
+          "src": "/assets/invitation/family-bell-right.webp",
+          "x": 305.59375,
+          "y": 90.390625,
+          "width": 30.390625,
+          "height": 39.1875
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-left.webp",
+          "x": 105.59375,
+          "y": 39.59375,
+          "width": 19.59375,
+          "height": 23.984375
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-right.webp",
+          "x": 230.390625,
+          "y": 39.59375,
+          "width": 19.984375,
+          "height": 23.96875
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 7,
+          "y": 281.078125,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 326,
+          "y": 281.078125,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 108.765625,
+          "y": 195.75,
+          "width": 142.46875,
+          "height": 12.796875
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 97.796875,
+          "y": 348.046875,
+          "width": 164.390625,
+          "height": 10.234375
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 108.765625,
+          "y": 455.125,
+          "width": 142.46875,
+          "height": 12.796875
+        },
+        {
+          "src": "/assets/invitation/family-garden.webp",
+          "x": 0,
+          "y": 300,
+          "width": 360,
+          "height": 340
+        },
+        {
+          "src": "/assets/invitation/family-garden-left.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-garden-right.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-floor.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "receptions": [
+        {
+          "src": "/assets/receptions/mandala-lotus.webp",
+          "x": 0,
+          "y": 0,
+          "width": 158.390625,
+          "height": 154.875
+        },
+        {
+          "src": "/assets/receptions/parrot-top.webp",
+          "x": 285.125,
+          "y": 14.71875,
+          "width": 47.875,
+          "height": 48.921875
+        },
+        {
+          "src": "/assets/receptions/parrot-lower.webp",
+          "x": 0,
+          "y": 431.984375,
+          "width": 32.390625,
+          "height": 32.390625
+        },
+        {
+          "src": "/assets/receptions/kolam-top.webp",
+          "x": 309.609375,
+          "y": 51.1875,
+          "width": 50.390625,
+          "height": 112.65625
+        },
+        {
+          "src": "/assets/receptions/kolam-lower.webp",
+          "x": 303.484375,
+          "y": 410.484375,
+          "width": 56.515625,
+          "height": 106
+        },
+        {
+          "src": "/assets/receptions/lotus-top.webp",
+          "x": 153,
+          "y": 20,
+          "width": 54,
+          "height": 24
+        },
+        {
+          "src": "/assets/receptions/heading-swash.webp",
+          "x": 133.203125,
+          "y": 157.671875,
+          "width": 93.59375,
+          "height": 11.515625
+        },
+        {
+          "src": "/assets/receptions/doorway.webp",
+          "x": 0,
+          "y": 454.375,
+          "width": 360,
+          "height": 185.625
+        },
+        {
+          "src": "/assets/receptions/banana-left.webp",
+          "x": 0,
+          "y": 463.859375,
+          "width": 107.21875,
+          "height": 106.875
+        },
+        {
+          "src": "/assets/receptions/jasmine-left.webp",
+          "x": 110.390625,
+          "y": 464.921875,
+          "width": 13.703125,
+          "height": 135
+        },
+        {
+          "src": "/assets/receptions/jasmine-right.webp",
+          "x": 236.25,
+          "y": 464.921875,
+          "width": 14.0625,
+          "height": 135
+        },
+        {
+          "src": "/assets/receptions/floor-kolam.webp",
+          "x": 133.59375,
+          "y": 615.734375,
+          "width": 92.8125,
+          "height": 24.25
+        }
+      ],
+      "save-the-date": [
+        {
+          "src": "/assets/save-date/wedding-scene.webp",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 266.421875
+        },
+        {
+          "src": "/assets/save-date/garland-left.webp",
+          "x": 0,
+          "y": 0,
+          "width": 69.765625,
+          "height": 351.890625
+        },
+        {
+          "src": "/assets/save-date/garland-right.webp",
+          "x": 289.921875,
+          "y": 0,
+          "width": 70.078125,
+          "height": 351.75
+        },
+        {
+          "src": "/assets/save-date/save-the-date.webp",
+          "x": 70.203125,
+          "y": 241.734375,
+          "width": 219.59375,
+          "height": 48.671875
+        },
+        {
+          "src": "/assets/save-date/and.webp",
+          "x": 161.390625,
+          "y": 354.421875,
+          "width": 37.21875,
+          "height": 23.671875
+        },
+        {
+          "src": "/assets/save-date/lotus-divider.webp",
+          "x": 115.203125,
+          "y": 489.859375,
+          "width": 129.59375,
+          "height": 19.4375
+        },
+        {
+          "src": "/assets/save-date/countdown-frame.webp",
+          "x": 40.8125,
+          "y": 526.359375,
+          "width": 281.734375,
+          "height": 86.421875
+        },
+        {
+          "src": "/assets/save-date/lotus-left.webp",
+          "x": 0,
+          "y": 499.5,
+          "width": 97.296875,
+          "height": 140.5
+        },
+        {
+          "src": "/assets/save-date/lotus-right.webp",
+          "x": 262.703125,
+          "y": 499.5,
+          "width": 97.296875,
+          "height": 140.5
+        }
+      ]
+    }
+  },
+  {
+    "name": "iphone",
+    "screenshots": {
+      "welcome": "95b91c0d7c91160455016c3d9f64c940638f729d806f9acc151b8467643eaebd",
+      "invitation": "bec9b8232b7f048e32cea71513a7a8c910ab14c4afa6c4b7c6ff220c14914206",
+      "wedding": "c12a495392455b28a8fd32141b115b5c6bb269c979385f39c0a1d5fd7b9e3c7a",
+      "receptions": "f7b2209d720a47acae10ecd073a53e68cda6e06d80d80b1c638823cceae5fbe0",
+      "save-the-date": "5092efa6fddea223fc1585da9b89451ee90ce49e5565cea87b51f96a7e9e3b2f",
+      "venue": "be88786b5c21b0a470dd4e68ef6ba15579d6cca47e182e13bd6316b9eca0b304",
+      "with-love": "4de886c60839162be4e883d972cc3d7c4001a1835102af446182c071c1f88669"
+    },
+    "art": {
+      "invitation": [
+        {
+          "src": "/assets/invitation/family-frame.webp",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 242.65625
+        },
+        {
+          "src": "/assets/invitation/family-bell-left.webp",
+          "x": 26.421875,
+          "y": 97.921875,
+          "width": 31.625,
+          "height": 42.453125
+        },
+        {
+          "src": "/assets/invitation/family-bell-right.webp",
+          "x": 331.0625,
+          "y": 97.921875,
+          "width": 32.921875,
+          "height": 42.4375
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-left.webp",
+          "x": 114.390625,
+          "y": 42.890625,
+          "width": 21.21875,
+          "height": 25.96875
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-right.webp",
+          "x": 249.59375,
+          "y": 42.890625,
+          "width": 21.65625,
+          "height": 25.984375
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 7,
+          "y": 370.6875,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 356,
+          "y": 370.6875,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 115.953125,
+          "y": 258.6875,
+          "width": 158.078125,
+          "height": 16.875
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 103.796875,
+          "y": 456.46875,
+          "width": 182.390625,
+          "height": 13.5
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 115.953125,
+          "y": 600.59375,
+          "width": 158.078125,
+          "height": 16.875
+        },
+        {
+          "src": "/assets/invitation/family-garden.webp",
+          "x": 0,
+          "y": 475.671875,
+          "width": 390,
+          "height": 368.328125
+        },
+        {
+          "src": "/assets/invitation/family-garden-left.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-garden-right.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-floor.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "receptions": [
+        {
+          "src": "/assets/receptions/mandala-lotus.webp",
+          "x": 0,
+          "y": 0,
+          "width": 171.59375,
+          "height": 167.78125
+        },
+        {
+          "src": "/assets/receptions/parrot-top.webp",
+          "x": 308.890625,
+          "y": 19.40625,
+          "width": 51.859375,
+          "height": 53
+        },
+        {
+          "src": "/assets/receptions/parrot-lower.webp",
+          "x": 10.125,
+          "y": 606.5,
+          "width": 46.40625,
+          "height": 46.40625
+        },
+        {
+          "src": "/assets/receptions/kolam-top.webp",
+          "x": 335.40625,
+          "y": 67.515625,
+          "width": 54.59375,
+          "height": 122.046875
+        },
+        {
+          "src": "/assets/receptions/kolam-lower.webp",
+          "x": 328.78125,
+          "y": 566.28125,
+          "width": 61.21875,
+          "height": 114.828125
+        },
+        {
+          "src": "/assets/receptions/lotus-top.webp",
+          "x": 165.75,
+          "y": 34.59375,
+          "width": 58.5,
+          "height": 26
+        },
+        {
+          "src": "/assets/receptions/heading-swash.webp",
+          "x": 144.296875,
+          "y": 201.5,
+          "width": 101.390625,
+          "height": 12.484375
+        },
+        {
+          "src": "/assets/receptions/doorway.webp",
+          "x": 0,
+          "y": 642.90625,
+          "width": 390,
+          "height": 201.09375
+        },
+        {
+          "src": "/assets/receptions/banana-left.webp",
+          "x": 0,
+          "y": 653.1875,
+          "width": 116.15625,
+          "height": 115.78125
+        },
+        {
+          "src": "/assets/receptions/jasmine-left.webp",
+          "x": 119.578125,
+          "y": 654.328125,
+          "width": 14.84375,
+          "height": 146.25
+        },
+        {
+          "src": "/assets/receptions/jasmine-right.webp",
+          "x": 255.9375,
+          "y": 654.328125,
+          "width": 15.234375,
+          "height": 146.25
+        },
+        {
+          "src": "/assets/receptions/floor-kolam.webp",
+          "x": 144.71875,
+          "y": 817.71875,
+          "width": 100.546875,
+          "height": 26.265625
+        }
+      ],
+      "save-the-date": [
+        {
+          "src": "/assets/save-date/wedding-scene.webp",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 288.625
+        },
+        {
+          "src": "/assets/save-date/garland-left.webp",
+          "x": 0,
+          "y": 0,
+          "width": 75.578125,
+          "height": 381.203125
+        },
+        {
+          "src": "/assets/save-date/garland-right.webp",
+          "x": 314.078125,
+          "y": 0,
+          "width": 75.921875,
+          "height": 381.078125
+        },
+        {
+          "src": "/assets/save-date/save-the-date.webp",
+          "x": 76.046875,
+          "y": 282.625,
+          "width": 237.890625,
+          "height": 52.734375
+        },
+        {
+          "src": "/assets/save-date/and.webp",
+          "x": 174.84375,
+          "y": 449.5,
+          "width": 40.3125,
+          "height": 25.640625
+        },
+        {
+          "src": "/assets/save-date/lotus-divider.webp",
+          "x": 124.796875,
+          "y": 660.609375,
+          "width": 140.390625,
+          "height": 21.046875
+        },
+        {
+          "src": "/assets/save-date/countdown-frame.webp",
+          "x": 44.21875,
+          "y": 720.875,
+          "width": 305.203125,
+          "height": 93.625
+        },
+        {
+          "src": "/assets/save-date/lotus-left.webp",
+          "x": 0,
+          "y": 691.796875,
+          "width": 105.40625,
+          "height": 152.203125
+        },
+        {
+          "src": "/assets/save-date/lotus-right.webp",
+          "x": 284.59375,
+          "y": 691.796875,
+          "width": 105.40625,
+          "height": 152.203125
+        }
+      ]
+    }
+  },
+  {
+    "name": "desktop",
+    "screenshots": {
+      "welcome": "7937a2406151b57c68f7580e4e90226913609e8fcf81e3e469845920d8f0bbd6",
+      "invitation": "4a08a5f9899c00c3920729e6444a6e2a618e3041f8df854b50a441c6768a0eeb",
+      "wedding": "d71e91c0cf36223c975e35cb165261913822429f3d5ff559135cbdc9d954a73f",
+      "receptions": "8c9e3bc3d2bed4b7c173c1383c99012b829fa1c5e513dc7b9b947eb8819dfd06",
+      "save-the-date": "f3a395b0033736c770123d10eba2914585a99493b9242fa68aad214dcae757ac",
+      "venue": "bd57658241a10b36c675343449f63f48069f67dedf622bf0f3048270f35b7794",
+      "with-love": "ddacb28dd2084a1cb653a4c4ebe83bcae00ac8e7c0c1a9cac0e555fe53275365"
+    },
+    "art": {
+      "invitation": [
+        {
+          "src": "/assets/invitation/family-frame.webp",
+          "x": 220,
+          "y": 0,
+          "width": 1000,
+          "height": 622.21875
+        },
+        {
+          "src": "/assets/invitation/family-bell-left.webp",
+          "x": 287.765625,
+          "y": 251.109375,
+          "width": 81.109375,
+          "height": 108.875
+        },
+        {
+          "src": "/assets/invitation/family-bell-right.webp",
+          "x": 1068.875,
+          "y": 251.109375,
+          "width": 84.4375,
+          "height": 108.875
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-left.webp",
+          "x": 513.328125,
+          "y": 109.984375,
+          "width": 54.4375,
+          "height": 66.65625
+        },
+        {
+          "src": "/assets/invitation/family-bell-small-right.webp",
+          "x": 860,
+          "y": 109.984375,
+          "width": 55.546875,
+          "height": 66.65625
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 252,
+          "y": 421.625,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-border-ornament.webp",
+          "x": 1161,
+          "y": 421.625,
+          "width": 27,
+          "height": 52.25
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 577.5,
+          "y": 379.046875,
+          "width": 285,
+          "height": 19.1875
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-divider-intro.webp",
+          "x": 577.5,
+          "y": 650.953125,
+          "width": 285,
+          "height": 19.1875
+        },
+        {
+          "src": "/assets/invitation/family-garden.webp",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "src": "/assets/invitation/family-garden-left.webp",
+          "x": 0,
+          "y": 439.046875,
+          "width": 190,
+          "height": 520.953125
+        },
+        {
+          "src": "/assets/invitation/family-garden-right.webp",
+          "x": 1300,
+          "y": 333.6875,
+          "width": 140,
+          "height": 626.3125
+        },
+        {
+          "src": "/assets/invitation/family-floor.webp",
+          "x": 395,
+          "y": 690,
+          "width": 650,
+          "height": 270
+        }
+      ],
+      "receptions": [
+        {
+          "src": "/assets/receptions/mandala-lotus.webp",
+          "x": 417.59375,
+          "y": 0,
+          "width": 266.109375,
+          "height": 260.203125
+        },
+        {
+          "src": "/assets/receptions/parrot-top.webp",
+          "x": 896.59375,
+          "y": 22.078125,
+          "width": 80.4375,
+          "height": 82.203125
+        },
+        {
+          "src": "/assets/receptions/parrot-lower.webp",
+          "x": 417.59375,
+          "y": 597.6875,
+          "width": 60.46875,
+          "height": 60.46875
+        },
+        {
+          "src": "/assets/receptions/kolam-top.webp",
+          "x": 937.734375,
+          "y": 76.796875,
+          "width": 84.65625,
+          "height": 189.265625
+        },
+        {
+          "src": "/assets/receptions/kolam-lower.webp",
+          "x": 927.453125,
+          "y": 596.65625,
+          "width": 94.9375,
+          "height": 178.078125
+        },
+        {
+          "src": "/assets/receptions/lotus-top.webp",
+          "x": 674.625,
+          "y": 26,
+          "width": 90.71875,
+          "height": 40.3125
+        },
+        {
+          "src": "/assets/receptions/heading-swash.webp",
+          "x": 641.375,
+          "y": 238.6875,
+          "width": 157.234375,
+          "height": 19.359375
+        },
+        {
+          "src": "/assets/receptions/doorway.webp",
+          "x": 417.59375,
+          "y": 648.15625,
+          "width": 604.796875,
+          "height": 311.84375
+        },
+        {
+          "src": "/assets/receptions/banana-left.webp",
+          "x": 417.59375,
+          "y": 664.09375,
+          "width": 180.125,
+          "height": 179.53125
+        },
+        {
+          "src": "/assets/receptions/jasmine-left.webp",
+          "x": 603.046875,
+          "y": 665.859375,
+          "width": 23.03125,
+          "height": 226.78125
+        },
+        {
+          "src": "/assets/receptions/jasmine-right.webp",
+          "x": 814.484375,
+          "y": 665.859375,
+          "width": 23.609375,
+          "height": 226.78125
+        },
+        {
+          "src": "/assets/receptions/floor-kolam.webp",
+          "x": 642.015625,
+          "y": 919.234375,
+          "width": 155.921875,
+          "height": 40.75
+        }
+      ],
+      "save-the-date": [
+        {
+          "src": "/assets/save-date/wedding-scene.webp",
+          "x": 408,
+          "y": 0,
+          "width": 624,
+          "height": 461.796875
+        },
+        {
+          "src": "/assets/save-date/garland-left.webp",
+          "x": 408,
+          "y": 0,
+          "width": 120.921875,
+          "height": 609.90625
+        },
+        {
+          "src": "/assets/save-date/garland-right.webp",
+          "x": 910.515625,
+          "y": 0,
+          "width": 121.484375,
+          "height": 609.765625
+        },
+        {
+          "src": "/assets/save-date/save-the-date.webp",
+          "x": 529.6875,
+          "y": 400.0625,
+          "width": 380.625,
+          "height": 84.375
+        },
+        {
+          "src": "/assets/save-date/and.webp",
+          "x": 687.734375,
+          "y": 549.9375,
+          "width": 64.515625,
+          "height": 41.046875
+        },
+        {
+          "src": "/assets/save-date/lotus-divider.webp",
+          "x": 607.6875,
+          "y": 718.703125,
+          "width": 224.625,
+          "height": 33.6875
+        },
+        {
+          "src": "/assets/save-date/countdown-frame.webp",
+          "x": 478.75,
+          "y": 763.015625,
+          "width": 488.328125,
+          "height": 149.796875
+        },
+        {
+          "src": "/assets/save-date/lotus-left.webp",
+          "x": 408,
+          "y": 716.453125,
+          "width": 168.65625,
+          "height": 243.546875
+        },
+        {
+          "src": "/assets/save-date/lotus-right.webp",
+          "x": 863.34375,
+          "y": 716.453125,
+          "width": 168.65625,
+          "height": 243.546875
+        }
+      ]
+    }
+  }
+]

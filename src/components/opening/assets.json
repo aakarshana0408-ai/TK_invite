@@ -1,0 +1,44 @@
+{
+  "wreath": {
+    "file": "wreath.webp",
+    "width": 1293,
+    "height": 1310,
+    "bytes": 664118,
+    "source": "design/opening-tk/reference.png"
+  },
+  "letter-t": {
+    "file": "letter-t.webp",
+    "width": 1293,
+    "height": 1310,
+    "bytes": 149336,
+    "source": "design/opening-tk/reference.png"
+  },
+  "letter-k": {
+    "file": "letter-k.webp",
+    "width": 1293,
+    "height": 1310,
+    "bytes": 214222,
+    "source": "design/opening-tk/reference.png"
+  },
+  "feather": {
+    "file": "feather.webp",
+    "width": 1293,
+    "height": 1310,
+    "bytes": 338556,
+    "source": "design/opening-tk/reference.png"
+  },
+  "wedding-couple": {
+    "file": "wedding-couple.webp",
+    "width": 965,
+    "height": 1483,
+    "bytes": 1600138,
+    "source": "design/opening-couple/reference.png"
+  },
+  "surroundings": {
+    "file": "surroundings.webp",
+    "width": 935,
+    "height": 680,
+    "bytes": 383282,
+    "source": "public/assets/invitation/opening-scene.webp"
+  }
+}

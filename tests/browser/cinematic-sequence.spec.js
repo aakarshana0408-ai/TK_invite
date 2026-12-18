@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test';
 import fs from 'node:fs/promises';
 
 const decorations=['.opening-frame .frame-art','.hero-ganesha'];
-const layers=['.monogram-letter-k','.monogram-letter-t','.monogram-botanical-wreath','.monogram-peacock-feather','.hero-names','.hero-date','.hero-tagline','.hero-scenery .cohesive-scene','.opening-explore'];
+const layers=['.monogram-letter-t','.monogram-letter-k','.monogram-botanical-wreath','.monogram-peacock-feather','.hero-names','.hero-date','.hero-tagline','.hero-scenery .cohesive-scene','.opening-explore'];
 for(const skip of [false,true])test(`${skip?'skipped':'complete'} intro immediately crossfades and starts the coordinated opening timeline`,async({page},info)=>{
  test.setTimeout(45000);await page.emulateMedia({reducedMotion:'no-preference'});
  await page.goto('/',{waitUntil:'domcontentloaded'});await page.locator('#welcome[data-ready=true]').waitFor();

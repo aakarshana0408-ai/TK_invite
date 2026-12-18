@@ -43,7 +43,7 @@ for(const viewport of sizes)test(`complete responsive layouts at ${viewport.widt
 test('live countdown, reference date and directions preserve the approved details',async({page})=>{
  await page.clock.setFixedTime(new Date('2027-02-11T02:59:57Z'));await ready(page);await expect(page.locator('.countdown-number').last()).toHaveText('03');
  await page.clock.setFixedTime(new Date('2027-02-11T02:59:58Z'));await reloadInvitation(page);await expect(page.locator('.countdown-number').last()).toHaveText('02');
- await expect(page.locator('.save-name')).toHaveText(['THIRUMARAN','KEERTHANA']);
+ await expect(page.locator('.save-name')).toHaveText(['THIRU','KHEERTHY']);
  await expect(page.locator('.save-date-row')).toHaveText('FEBRUARY112027');
  await expect(page.locator('.save-date-row')).toHaveAttribute('datetime','2027-02-11');
  await expect(page.locator('#save-the-date .calendar')).toHaveCount(0);

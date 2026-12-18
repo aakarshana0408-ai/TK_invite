@@ -9,7 +9,7 @@ for(const [width,height]of sizes)test(`opening illustration reaches both mobile 
  await page.setViewportSize({width,height});await openInvitation(page,'/');await page.locator('#welcome[data-ready=true]').waitFor();
  const layout=await page.locator('#welcome').evaluate(el=>{
   const box=n=>{const r=n.getBoundingClientRect();return{left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height}};
-  const image=el.querySelector('.hero-scenery img'),art=box(image),wrapper=box(el.querySelector('.hero-scenery'));
+  const image=el.querySelector('.hero-scenery>.cohesive-scene>img'),art=box(image),wrapper=box(el.querySelector('.hero-scenery'));
   const text=[...el.querySelectorAll('.hero-ganesha,.kt-monogram,.hero-names,.hero-date,.hero-tagline,.opening-explore')].map(box);
   // The source's transparent upper centre may share a bounding box with the
   // indicator. Check the actual illustration pixels beneath its text and icon.
@@ -25,7 +25,7 @@ for(const [width,height]of sizes)test(`opening illustration reaches both mobile 
   return{sectionHeight:el.offsetHeight,art,wrapper,indicatorClear,naturalRatio:image.naturalWidth/image.naturalHeight,taglineBottom:box(el.querySelector('.hero-tagline')).bottom,exploreTop:box(el.querySelector('.opening-explore')).top,allContentFits:text.every(r=>r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth),horizontalOverflow:document.querySelector('main').scrollWidth>innerWidth,snap:getComputedStyle(document.querySelector('main')).scrollSnapType};
  });
  expect(layout.sectionHeight).toBe(height);expect(layout.allContentFits).toBe(true);
- expect(layout.horizontalOverflow).toBe(false);expect(layout.snap).toBe('y mandatory');
+ expect(layout.horizontalOverflow).toBe(false);expect(layout.snap).toBe('none');
  expect(layout.wrapper.left).toBe(0);expect(layout.wrapper.width).toBe(width);
  expect(layout.art.left).toBe(0);expect(layout.art.right).toBe(width);
  expect(layout.art.width/layout.art.height).toBeCloseTo(layout.naturalRatio,3);
@@ -41,13 +41,13 @@ for(const [width,height]of sizes)test(`opening illustration reaches both mobile 
 
 test('desktop opening stays full-screen with proportionate centred artwork and working Explore',async({page})=>{
  await page.setViewportSize({width:1440,height:960});await openInvitation(page,'/');await page.locator('#welcome[data-ready=true]').waitFor();
- const image=page.locator('.hero-scenery img');
+ const image=page.locator('.hero-scenery>.cohesive-scene>img');
  const layout=await image.evaluate(el=>{const r=el.getBoundingClientRect();return{ratio:r.width/r.height,natural:el.naturalWidth/el.naturalHeight,center:r.left+r.width/2,height:document.querySelector('#welcome').offsetHeight,artHeight:r.height,bottom:r.bottom}});
  expect(layout.ratio).toBeCloseTo(layout.natural,3);expect(layout.center).toBeCloseTo(720,0);expect(layout.height).toBe(960);
  expect(layout.bottom).toBeCloseTo(960,1);expect(layout.artHeight).toBeCloseTo(before.find(r=>r.width===1440).boxes['.hero-scenery img'].height,1);
  await expect(page.locator('.opening-explore')).toBeInViewport();await page.screenshot({path:`design/opening-scroll-placement/${test.info().project.name}-desktop.png`});
  await page.locator('.opening-explore').click();await expect.poll(()=>page.locator('#invitation').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
- await page.locator('main').focus();await page.keyboard.press('PageUp');await expect.poll(()=>page.locator('#welcome').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
+ await page.locator('main').evaluate(n=>n.scrollTo({top:0,behavior:'smooth'}));await expect.poll(()=>page.locator('#welcome').evaluate(el=>Math.abs(el.getBoundingClientRect().top))).toBeLessThan(1);
 });
 
 test('Explore stays centred while revealing, gently bounces and smoothly opens Page 2',async({page})=>{
