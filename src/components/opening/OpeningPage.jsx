@@ -6,7 +6,7 @@ import './opening-entrance.css';
 
 function OpeningArt({name,className='',children}){
  const asset=artwork[name];
- return <span className={`original-art enter ${className}`} data-opening-art={name} aria-hidden="true"><img src={`/assets/opening-v2/${asset.file}`} width={asset.width} height={asset.height} alt="" decoding="async" draggable="false"/>{children}</span>;
+ return <span className={`original-art enter ${className}`} data-opening-art={name} aria-hidden="true"><img src={asset.src||`/assets/opening-v2/${asset.file}`} width={asset.width} height={asset.height} alt="" decoding="async" draggable="false"/>{children}</span>;
 }
 function OpeningMonogram(){
  return <figure className="kt-monogram opening-tk-monogram" role="img" aria-label="TK" style={{aspectRatio:'297 / 301'}}>
@@ -45,7 +45,7 @@ export default function OpeningPage({onExplore,entranceEnabled=true}){
     <Reveal as="p" className="hero-tagline" delay={.38}>{wedding.copy.tagline}</Reveal>
     <Reveal as="a" className="opening-explore" href="#invitation" onClick={onExplore} aria-label="Scroll to explore the family invitation" delay={.4}><span>SCROLL TO EXPLORE</span><svg viewBox="0 0 32 27" aria-hidden="true"><path d="m6 5 10 9L26 5M6 14l10 9 10-9"/></svg></Reveal>
    </div>
-   <div className="hero-scenery"><OpeningArt name="surroundings" className="cohesive-scene opening-scene"><OpeningArt name="wedding-couple" className="opening-couple"/></OpeningArt></div>
+   <div className="hero-scenery"><OpeningArt name="surroundings" className="cohesive-scene opening-scene"><OpeningArt name="ground" className="opening-ground"/><OpeningArt name="wedding-couple" className="opening-couple"/></OpeningArt></div>
   </div>
  </section>;
 }

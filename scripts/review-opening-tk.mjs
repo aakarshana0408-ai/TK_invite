@@ -2,7 +2,7 @@ import {chromium,webkit} from '@playwright/test';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 
-const before=process.argv.includes('--before'),root='design/opening-tk-update';
+const before=process.argv.includes('--before'),root=process.argv.find(arg=>arg.startsWith('--directory='))?.slice(12)||'design/opening-tk-update';
 await fs.mkdir(root,{recursive:true});
 const results=[];
 for(const [name,engine,viewport,isMobile] of [
