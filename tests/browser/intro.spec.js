@@ -36,7 +36,7 @@ test('one gesture starts music and video; natural end crossfades with uninterrup
   new MutationObserver(items=>{for(const item of items)if(item.target.matches?.('.cinematic-shell'))window.introEvents.push({type:item.target.dataset.introPhase,at:performance.now(),entered:document.querySelector('#welcome')?.dataset.entered})}).observe(document,{subtree:true,attributes:true,attributeFilter:['data-intro-phase']});
  });
  await open(page);await page.evaluate(()=>{window.originalAudio=document.querySelector('audio')});await begin(page);await playing(page);await expect(page.locator('.music-control button')).toHaveAttribute('aria-pressed','true');await expect(page.locator('audio')).toHaveAttribute('loop','');
- const requests=await page.evaluate(()=>window.playRequests);expect(requests.map(r=>r.type)).toEqual(['AUDIO','VIDEO']);expect(requests.every(r=>r.active&&r.sameTurn)).toBe(true);expect(requests[0].time).toBeCloseTo(.5,3);expect(requests[1].time).toBe(0);
+ const requests=await page.evaluate(()=>window.playRequests);expect(requests.map(r=>r.type)).toEqual(['AUDIO','VIDEO']);expect(requests.every(r=>r.active&&r.sameTurn)).toBe(true);expect(requests[0].time).toBe(0);expect(requests[1].time).toBe(0);
  expect(await page.locator('video').evaluate(v=>v.muted)).toBe(true);await entered(page);
  const events=await page.evaluate(()=>window.introEvents),end=events.find(e=>e.type==='ended'),done=events.find(e=>e.type==='done');
  expect(events.filter(e=>e.type==='ended')).toHaveLength(1);expect(end.time).toBeCloseTo(end.duration,2);expect(done.at).toBeGreaterThanOrEqual(end.at);expect(done.entered).toBe('true');expect(done.at-end.at).toBeGreaterThanOrEqual(800);expect(done.at-end.at).toBeLessThan(1500);

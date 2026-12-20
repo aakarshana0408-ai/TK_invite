@@ -3,17 +3,20 @@ import {test,expect} from '@playwright/test';
 async function begin(page){
  await page.goto('/',{waitUntil:'domcontentloaded'});
  await expect(page.locator('.welcome-play')).toBeVisible();
- await expect(page.locator('audio')).toHaveAttribute('src','/audio/wedding-music.mp3');
+ await expect(page.locator('audio')).toHaveAttribute('src','/audio/wedding-music.mp3?v=30fc78e4a992');
  expect(await page.locator('audio').evaluate(a=>a.paused)).toBe(true);
- await page.evaluate(()=>{window.suppliedMusic=document.querySelector('audio');window.musicPauses=[];window.suppliedMusic.addEventListener('pause',()=>window.musicPauses.push(window.suppliedMusic.currentTime))});
+ await page.evaluate(()=>{window.suppliedMusic=document.querySelector('audio');window.musicPauses=[];window.suppliedMusic.addEventListener('pause',()=>window.musicPauses.push(window.suppliedMusic.currentTime));const original=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){if(this.tagName==='AUDIO'&&window.initialMusicTime===undefined)window.initialMusicTime=this.currentTime;return original.call(this)}});
  await page.locator('.welcome-play').click();
  await expect(page.locator('.music-control button')).toHaveAttribute('aria-pressed','true');
  await expect.poll(()=>page.locator('audio').evaluate(a=>a.currentTime)).toBeGreaterThan(.15);
  expect(await page.locator('video').evaluate(v=>v.muted)).toBe(true);
+ expect(await page.evaluate(()=>window.initialMusicTime)).toBe(0);
+ await expect.poll(()=>page.locator('audio').evaluate(a=>a.duration)).toBeGreaterThan(64);
+ expect(await page.locator('audio').evaluate(a=>a.duration)).toBeLessThan(65);
 }
 async function entered(page){await expect(page.locator('.cinematic-intro')).toHaveCount(0,{timeout:20000});await expect(page.locator('main')).toBeFocused()}
 
-test('supplied Wedding Bells MP3 plays through the full intro and every invitation page',async({page})=>{
+test('supplied violin cover from source 00:10 plays through the full intro and every invitation page',async({page})=>{
  test.setTimeout(45000);await begin(page);await entered(page);
  expect(await page.locator('audio').evaluate(a=>!a.paused&&a.currentTime>9&&a.error===null)).toBe(true);
  for(const id of ['invitation','wedding','receptions','save-the-date','venue','with-love']){

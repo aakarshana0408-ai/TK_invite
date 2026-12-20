@@ -5,6 +5,7 @@ const MusicContext=createContext(null);
 // Public assets remain local. An absent, not-yet-supplied track must not produce
 // a broken request or substitute unrelated music. Adding the MP3 enables it.
 const localTracks=import.meta.glob('/public/audio/wedding-music.mp3',{eager:true,query:'?url',import:'default'});
+const trackUrl=wedding.music.src==='/audio/wedding-music.mp3'?'/audio/wedding-music.mp3?v=30fc78e4a992':wedding.music.src;
 
 // One persistent player serves the existing control and the closing footer.
 export function BackgroundMusicProvider({children}){
@@ -21,7 +22,8 @@ export function BackgroundMusicProvider({children}){
  const start=useCallback(()=>{
   if(begun.current)return;
   begun.current=true;
-  if(audio.current)audio.current.currentTime=.5;
+  // The supplied violin cover is already trimmed from source time 00:10.
+  if(audio.current)audio.current.currentTime=0;
   // Called directly from the welcome button, before any transition or await.
   return play();
  },[play]);
@@ -40,7 +42,7 @@ export function BackgroundMusicProvider({children}){
   }
  };
  return <MusicContext.Provider value={{available,playing,failed,start,toggle}}>
-  <audio ref={audio} src={available?wedding.music.src:undefined} loop preload="auto" onPlaying={()=>{setPlaying(true);setFailed(false)}} onTimeUpdate={event=>{if(event.currentTarget.currentTime>.1)lastTime.current=event.currentTarget.currentTime}} onPause={handlePause} onEnded={()=>setPlaying(false)} onError={()=>{wanted.current=false;setPlaying(false);setFailed(true)}}/>
+  <audio ref={audio} src={available?trackUrl:undefined} loop preload="auto" onPlaying={()=>{setPlaying(true);setFailed(false)}} onTimeUpdate={event=>{if(event.currentTarget.currentTime>.1)lastTime.current=event.currentTarget.currentTime}} onPause={handlePause} onEnded={()=>setPlaying(false)} onError={()=>{wanted.current=false;setPlaying(false);setFailed(true)}}/>
   {children}
  </MusicContext.Provider>;
 }

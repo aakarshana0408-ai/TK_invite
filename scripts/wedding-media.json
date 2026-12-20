@@ -1,0 +1,23 @@
+{
+  "soundtrack": {
+    "source": "vidssave.com Endhayya Saami (Violin Cover) 240P.mp4",
+    "sourceSha256": "aea3a8671f28751f5921001cfb87d4705329f452d6b1f83587a236a7f85c5039",
+    "startSeconds": 10,
+    "end": "source end",
+    "publicAsset": "/audio/wedding-music.mp3",
+    "sha256": "30fc78e4a9920bd2a94c567e07be91679da1abf6e989799eb712894fa9a7ab9c",
+    "encoding": "MP3 VBR quality 2; no volume or fade changes"
+  },
+  "intro": {
+    "source": "Tamil_wedding_invitation_intro_v\u2026_66b51292_720p.mp4",
+    "publicAsset": "/videos/wedding-intro.mp4",
+    "sourceSha256": "a4aa3952dc559ee08d865fe6f22c32e0de673f53743e43ea5e926e96a3a0c1dd",
+    "sha256": "a4aa3952dc559ee08d865fe6f22c32e0de673f53743e43ea5e926e96a3a0c1dd",
+    "originalBytesPreserved": true
+  },
+  "poster": {
+    "publicAsset": "/videos/intro-poster.webp",
+    "sha256": "1ce38f5f536d68060ad3c529ddaacc0a6080a493d1295a76f768c7739135dfa8",
+    "source": "exact first decoded intro frame, lossless WebP"
+  }
+}
