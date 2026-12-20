@@ -12,7 +12,7 @@ test('reception reference stays complete, balanced and readable across mobile an
   await expect(section.getByRole('heading',{name:'House Reception',exact:true})).toHaveCount(0);
   await expect(section.locator('.reception-house,[data-reception-art=divider-wide],[data-reception-art=divider-house]')).toHaveCount(0);
   await expect(section.locator('.reception-title img')).toHaveCount(0);
-  await expect(section.locator('.reception-host')).toHaveText(['At Groom’s House','At Bride’s House']);
+  await expect(section.locator('.reception-host')).toHaveText(['Groom’s House','Bride’s House']);
   await expect(section.locator('time')).toHaveText(['Friday,12 February 2027','Saturday,13 February 2027']);
   for(const[i,event]of wedding.receptions.entries()){
    const column=section.locator('.reception-column').nth(i);
