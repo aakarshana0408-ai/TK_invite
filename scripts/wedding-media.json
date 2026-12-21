@@ -9,15 +9,15 @@
     "encoding": "MP3 VBR quality 2; no volume or fade changes"
   },
   "intro": {
-    "source": "Tamil_wedding_invitation_intro_v\u2026_66b51292_720p.mp4",
+    "source": "gemini_generated_video_1f5bfc3c.mp4",
     "publicAsset": "/videos/wedding-intro.mp4",
-    "sourceSha256": "a4aa3952dc559ee08d865fe6f22c32e0de673f53743e43ea5e926e96a3a0c1dd",
-    "sha256": "a4aa3952dc559ee08d865fe6f22c32e0de673f53743e43ea5e926e96a3a0c1dd",
+    "sourceSha256": "4e52d52ef496c8afc349aad575c824ff4a0b398fc4feffcac23a213a4af1022f",
+    "sha256": "4e52d52ef496c8afc349aad575c824ff4a0b398fc4feffcac23a213a4af1022f",
     "originalBytesPreserved": true
   },
   "poster": {
     "publicAsset": "/videos/intro-poster.webp",
-    "sha256": "1ce38f5f536d68060ad3c529ddaacc0a6080a493d1295a76f768c7739135dfa8",
+    "sha256": "c1d3ef9a53eba34fcadbe67513ef7c2649f79497969289d5c3d7176c1949a750",
     "source": "exact first decoded intro frame, lossless WebP"
   }
 }
